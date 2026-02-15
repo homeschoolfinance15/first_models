@@ -1,0 +1,1077 @@
+City,State,Region,Population,Distance to Nearest Metro (miles),Nearest Metro,City Type,Latitude,Longitude
+New York,NY,Northeast,8622467.0,0.0,New York,Major Metro (>2M),40.712728,-74.006015
+Los Angeles,CA,West,3881041.0,0.0,Los Angeles,Major Metro (>2M),34.053691,-118.242766
+Chicago,IL,Midwest,2721914.0,0.0,Chicago,Major Metro (>2M),41.875562,-87.624421
+Houston,TX,South,2296253.0,0.0,Houston,Major Metro (>2M),29.758938,-95.367697
+Phoenix,AZ,West,1609456.0,0.0,Phoenix,Major Metro (>2M),33.448437,-112.074141
+Philadelphia,PA,Northeast,1593208.0,0.0,Philadelphia,Major Metro (>2M),39.952724,-75.163526
+San Antonio,TX,South,1445662.0,0.0,San Francisco,Major Metro (>2M),29.4246,-98.495141
+San Diego,CA,West,1383987.0,0.0,San Francisco,Major Metro (>2M),32.71742,-117.162772
+Dallas,TX,South,1300642.0,0.0,Dallas,Major Metro (>2M),32.776272,-96.796856
+Jacksonville,FL,South,950203.0,124.28,Orlando,Other City,30.326225,-81.657918
+Fort Worth,TX,South,924663.0,31.23,Dallas,Large Metro (>500k),32.753177,-97.332746
+Austin,TX,South,958202.0,0.0,Austin,Major Metro (>2M),30.271129,-97.7437
+San Jose,CA,West,1001176.0,0.0,San Francisco,Major Metro (>2M),37.336166,-121.890591
+Charlotte,NC,South,875045.0,0.0,Charlotte,Major Metro (>2M),35.227209,-80.843083
+Columbus,OH,Midwest,902449.0,0.0,Columbus,Major Metro (>2M),39.96226,-83.000707
+Indianapolis,IN,Midwest,882006.0,0.0,Indianapolis,Major Metro (>2M),39.768333,-86.15835
+San Francisco,CA,West,851036.0,0.0,San Francisco,Major Metro (>2M),37.787936,-122.40752
+Seattle,WA,West,734603.0,0.0,Seattle,Major Metro (>2M),47.603832,-122.330062
+Denver,CO,West,710800.0,0.0,Denver,Major Metro (>2M),39.739236,-104.984862
+Oklahoma City,OK,South,681088.0,190.37,Dallas,Large Metro (>500k),35.472989,-97.517054
+Nashville,TN,South,,214.5,Atlanta,Large Metro (>500k),36.162277,-86.774298
+Washington,DC,Unknown,670587.0,0.0,Washington,Major Metro (>2M),38.895037,-77.036543
+El Paso,TX,South,677181.0,345.95,Phoenix,Large Metro (>500k),31.7601,-106.487048
+Las Vegas,NV,West,644835.0,0.0,Las Vegas,Major Metro (>2M),36.167426,-115.148413
+Boston,MA,Northeast,665945.0,0.0,Boston,Major Metro (>2M),42.358834,-71.05783
+Detroit,MI,Midwest,636787.0,0.0,Detroit,Major Metro (>2M),42.331551,-83.04664
+Portland,OR,West,646101.0,0.0,Portland,Major Metro (>2M),45.520247,-122.674194
+Louisville,KY,South,,89.32,Cincinnati,Large Metro (>500k),38.254238,-85.759407
+Memphis,TN,South,630027.0,240.18,St. Louis,Large Metro (>500k),35.146025,-90.051764
+Baltimore,MD,South,584548.0,0.0,Baltimore,Major Metro (>2M),39.290882,-76.610759
+Albuquerque,NM,West,562551.0,330.12,Phoenix,Large Metro (>500k),35.084103,-106.650985
+Milwaukee,WI,Midwest,573299.0,81.37,Chicago,Large Metro (>500k),43.038648,-87.909075
+Tucson,AZ,West,4642.0,105.93,Phoenix,Large Metro (>500k),32.222876,-110.974847
+Fresno,CA,West,541528.0,157.87,Sacramento,Large Metro (>500k),36.739442,-119.78483
+Sacramento,CA,West,523600.0,0.0,Sacramento,Major Metro (>2M),38.581061,-121.493895
+Atlanta,GA,South,494838.0,0.0,Atlanta,Major Metro (>2M),33.754466,-84.389815
+Mesa,AZ,West,503390.0,4.95,Gilbert,Other City,33.415101,-111.831455
+Kansas City,MO,Midwest,505958.0,0.0,Kansas City,Major Metro (>2M),39.100105,-94.578142
+Colorado Springs,CO,West,479612.0,63.07,Denver,Large Metro (>500k),38.833958,-104.825348
+Raleigh,NC,South,465517.0,129.97,Charlotte,Large Metro (>500k),35.780398,-78.639099
+Omaha,NE,Midwest,489201.0,165.43,Kansas City,Large Metro (>500k),41.258746,-95.938376
+Miami,FL,South,443665.0,0.0,Miami,Major Metro (>2M),25.774157,-80.193597
+Virginia Beach,VA,South,457900.0,17.17,Norfolk,Other City,36.849658,-75.976075
+Long Beach,CA,West,462293.0,13.38,Huntington Beach,Other City,33.769016,-118.191604
+Oakland,CA,West,437825.0,8.36,San Francisco,Other City,37.804456,-122.271356
+Minneapolis,MN,Midwest,426877.0,0.0,Minneapolis,Major Metro (>2M),44.9773,-93.265469
+Bakersfield,CA,West,404321.0,101.24,Los Angeles,Large Metro (>500k),35.373871,-119.019463
+Tulsa,OK,South,411938.0,217.3,Kansas City,Large Metro (>500k),36.156312,-95.992752
+Tampa,FL,South,388768.0,0.0,Tampa,Major Metro (>2M),27.944985,-82.458311
+Arlington,TX,South,393469.0,18.28,Dallas,Large Metro (>500k),32.735582,-97.107119
+Wichita,KS,Midwest,395951.0,178.46,Kansas City,Large Metro (>500k),37.692236,-97.337545
+Aurora,CO,West,387349.0,8.49,Denver,Large Metro (>500k),39.740511,-104.830994
+New Orleans,LA,South,380408.0,0.0,New York,Major Metro (>2M),29.956142,-90.073393
+Cleveland,OH,Midwest,370365.0,0.0,Cleveland,Major Metro (>2M),41.499657,-81.693677
+Honolulu,HI,West,,2396.59,San Francisco,Large Metro (>500k),21.304547,-157.855676
+Anaheim,CA,West,347111.0,24.25,Los Angeles,Large Metro (>500k),33.834752,-117.911732
+Henderson,NV,West,318063.0,12.97,Las Vegas,Large Metro (>500k),36.03196,-114.982272
+Orlando,FL,South,307738.0,0.0,Orlando,Major Metro (>2M),28.542122,-81.379045
+Lexington,KY,South,,72.89,Cincinnati,Large Metro (>500k),38.046407,-84.497039
+Stockton,CA,West,320030.0,44.43,Sacramento,Large Metro (>500k),37.957702,-121.290779
+Riverside,CA,West,316076.0,0.0,Riverside,Major Metro (>2M),33.982495,-117.374238
+Corpus Christi,TX,South,317804.0,132.17,San Antonio,Large Metro (>500k),27.76353,-97.403319
+Irvine,CA,West,304527.0,32.93,Riverside,Large Metro (>500k),33.685697,-117.825981
+Cincinnati,OH,Midwest,308870.0,0.0,Cincinnati,Major Metro (>2M),39.101454,-84.51246
+Santa Ana,CA,West,311379.0,29.81,Los Angeles,Large Metro (>500k),33.749495,-117.873221
+Newark,NJ,Northeast,307355.0,8.87,New York,Large Metro (>500k),40.735657,-74.172367
+St. Paul,MN,Midwest,12465.0,0.0,St. Louis,Major Metro (>2M),44.949749,-93.093103
+Pittsburgh,PA,Northeast,303843.0,0.0,Pittsburgh,Major Metro (>2M),40.440697,-80.002567
+Greensboro,NC,South,297202.0,83.05,Charlotte,Large Metro (>500k),36.072635,-79.791975
+Durham,NC,South,284094.0,121.49,Charlotte,Large Metro (>500k),35.996653,-78.901805
+Lincoln,NE,Midwest,290531.0,163.35,Kansas City,Large Metro (>500k),40.808886,-96.707775
+Jersey City,NJ,Northeast,287899.0,2.26,New York,Large Metro (>500k),40.721568,-74.047455
+Plano,TX,South,284948.0,17.42,Dallas,Large Metro (>500k),33.013676,-96.69251
+Anchorage,AK,West,290674.0,1437.73,Seattle,Other City,61.216313,-149.894852
+North Las Vegas,NV,West,264022.0,0.0,Las Vegas,Major Metro (>2M),36.200519,-115.121475
+St. Louis,MO,Midwest,17088.0,0.0,St. Louis,Major Metro (>2M),38.625406,-90.190009
+Madison,WI,Midwest,268516.0,121.88,Chicago,Large Metro (>500k),43.07469,-89.384166
+Chandler,AZ,West,275618.0,16.65,Phoenix,Large Metro (>500k),33.306203,-111.841185
+Gilbert,AZ,West,267267.0,17.74,Phoenix,Large Metro (>500k),33.352763,-111.789037
+Reno,NV,West,265196.0,111.48,Sacramento,Large Metro (>500k),39.526179,-119.812658
+Buffalo,NY,Northeast,276688.0,173.36,Cleveland,Large Metro (>500k),42.886416,-78.878149
+Chula Vista,CA,West,276103.0,6.87,San Diego,Large Metro (>500k),32.640054,-117.084195
+Fort Wayne,IN,Midwest,264514.0,105.26,Indianapolis,Large Metro (>500k),41.07999,-85.138601
+Lubbock,TX,South,258190.0,297.88,Dallas,Large Metro (>500k),33.585568,-101.847021
+Toledo,OH,Midwest,269962.0,53.24,Detroit,Large Metro (>500k),41.652914,-83.537817
+St. Petersburg,FL,South,259343.0,0.0,St. Louis,Major Metro (>2M),27.771226,-82.634026
+Laredo,TX,South,255293.0,145.65,San Antonio,Large Metro (>500k),27.507921,-99.506983
+Irving,TX,South,254962.0,9.31,Dallas,Large Metro (>500k),32.829518,-96.944218
+Chesapeake,VA,South,249377.0,157.09,Washington,Large Metro (>500k),36.716831,-76.249445
+Glendale,AZ,West,248083.0,8.97,Phoenix,Large Metro (>500k),33.538686,-112.185994
+Winston-Salem,NC,South,249571.0,68.96,Charlotte,Large Metro (>500k),36.099813,-80.244052
+Port St. Lucie,FL,South,210520.0,105.94,Miami,Large Metro (>500k),27.293933,-80.350328
+Scottsdale,AZ,West,240537.0,9.11,Phoenix,Large Metro (>500k),33.494219,-111.926018
+Garland,TX,South,244026.0,13.13,Dallas,Large Metro (>500k),32.912624,-96.638883
+Boise City,ID,West,234192.0,345.44,Portland,Large Metro (>500k),43.616616,-116.200886
+Norfolk,VA,South,236973.0,147.68,Washington,Large Metro (>500k),36.84937,-76.289954
+Spokane,WA,West,227922.0,229.22,Seattle,Large Metro (>500k),47.657193,-117.42351
+Richmond,VA,South,227171.0,96.85,Washington,Large Metro (>500k),37.538509,-77.43428
+Fremont,CA,West,228795.0,28.32,San Francisco,Other City,37.54827,-121.988571
+Huntsville,AL,South,215025.0,142.82,Atlanta,Large Metro (>500k),34.729847,-86.585901
+Hialeah,FL,South,222996.0,7.16,Miami,Large Metro (>500k),25.826777,-80.281401
+San Bernardino,CA,West,221041.0,0.0,San Francisco,Major Metro (>2M),34.825302,-116.083314
+Tacoma,WA,West,219234.0,25.41,Seattle,Large Metro (>500k),47.245501,-122.438329
+Moreno Valley,CA,West,209578.0,8.84,Riverside,Large Metro (>500k),33.937518,-117.230579
+Fontana,CA,West,209279.0,8.41,Riverside,Large Metro (>500k),34.092295,-117.43433
+Des Moines,IA,Midwest,213164.0,178.84,Kansas City,Large Metro (>500k),41.586865,-93.624949
+Newport News,VA,South,185118.0,11.82,Norfolk,Other City,36.977502,-76.42977
+Oxnard,CA,West,202279.0,54.62,Los Angeles,Large Metro (>500k),34.197631,-119.180381
+Fayetteville,NC,South,208697.0,111.91,Charlotte,Large Metro (>500k),35.052576,-78.878292
+Midland,TX,South,132490.0,120.31,Lubbock,Other City,31.83688,-102.010377
+Yonkers,NY,Northeast,209780.0,16.09,New York,Large Metro (>500k),40.93121,-73.898747
+Huntington Beach,CA,West,197481.0,29.33,Los Angeles,Large Metro (>500k),33.678334,-118.000016
+Montgomery,AL,South,199819.0,146.13,Atlanta,Large Metro (>500k),32.377711,-86.309078
+Augusta,GA,South,,137.25,Charlotte,Large Metro (>500k),33.470971,-81.974843
+Shreveport,LA,South,186183.0,178.69,Dallas,Large Metro (>500k),32.513536,-93.747784
+Akron,OH,Midwest,190273.0,30.15,Cleveland,Large Metro (>500k),41.083064,-81.518485
+Glendale,CA,West,194512.0,6.53,Los Angeles,Large Metro (>500k),34.146942,-118.247847
+Tempe,AZ,West,181005.0,7.9,Phoenix,Large Metro (>500k),33.425512,-111.940016
+Grand Rapids,MI,Midwest,11385.0,125.2,Chicago,Large Metro (>500k),42.963242,-85.667864
+Cape Coral,FL,South,198912.0,100.65,Tampa,Large Metro (>500k),26.562574,-81.94388
+Amarillo,TX,South,200360.0,334.28,Dallas,Large Metro (>500k),35.20729,-101.837119
+Salt Lake City,UT,West,201269.0,362.34,Las Vegas,Large Metro (>500k),40.75962,-111.886797
+Pembroke Pines,FL,South,170472.0,17.85,Miami,Large Metro (>500k),26.006194,-80.287209
+Tallahassee,FL,South,198259.0,203.7,Tampa,Large Metro (>500k),30.438083,-84.280933
+Galt,CA,West,25350.0,11.32,Elk Grove,Other City,38.254637,-121.299948
+Elk Grove,CA,West,176105.0,13.65,Sacramento,Large Metro (>500k),38.408799,-121.371618
+Overland Park,KS,Midwest,196676.0,10.38,Kansas City,Large Metro (>500k),38.97425,-94.68517
+Knoxville,TN,South,191857.0,154.73,Atlanta,Large Metro (>500k),35.960395,-83.921026
+Mobile,AL,South,186316.0,300.36,Atlanta,Large Metro (>500k),30.691346,-88.043751
+Worcester,MA,Northeast,204191.0,38.65,Boston,Large Metro (>500k),42.262562,-71.801888
+Brownsville,TX,South,186999.0,250.05,San Antonio,Large Metro (>500k),25.902429,-97.49817
+Vancouver,WA,West,190700.0,7.98,Portland,Large Metro (>500k),45.630695,-122.674456
+Fort Lauderdale,FL,South,182673.0,25.01,Miami,Large Metro (>500k),26.122308,-80.143379
+Little Rock,AR,South,202218.0,291.65,St. Louis,Large Metro (>500k),34.746507,-92.289627
+Joliet,IL,Midwest,150221.0,20.27,Aurora,Other City,41.52636,-88.084021
+Denton,TX,South,142262.0,27.83,Irving,Other City,33.183879,-97.141342
+New Haven,CT,Northeast,135736.0,0.0,New York,Major Metro (>2M),41.308214,-72.925052
+Providence,RI,Northeast,47012.0,36.3,Worcester,Other City,41.823989,-71.412834
+Gainesville,FL,South,142414.0,95.69,Orlando,Other City,29.651968,-82.324985
+Peosta,IA,Midwest,1852.0,85.14,Madison,Other City,42.446953,-90.84338
+Rancho Cucamonga,CA,West,174696.0,14.24,Riverside,Large Metro (>500k),34.103319,-117.575173
+Chattanooga,TN,South,181288.0,75.7,Huntsville,Other City,35.045722,-85.309488
+Santa Clarita,CA,West,225850.0,30.54,Los Angeles,Large Metro (>500k),34.412796,-118.553809
+Springfield,MO,Midwest,168873.0,148.08,Kansas City,Large Metro (>500k),37.208173,-93.292271
+Carrollton,TX,South,132284.0,9.84,Irving,Other City,32.951547,-96.903424
+Boise,ID,West,234192.0,345.44,Portland,Large Metro (>500k),43.616616,-116.200886
+Palm Bay,FL,South,121513.0,52.54,Port St. Lucie,Other City,27.994697,-80.636614
+Eagan,MN,Midwest,68262.0,10.07,Saint Paul,Other City,44.818173,-93.165918
+Garden Grove,CA,West,171637.0,25.65,Los Angeles,Large Metro (>500k),33.774629,-117.946372
+Hartford,CT,Northeast,121057.0,57.21,Worcester,Other City,41.764582,-72.690855
+Bridgeport,CT,Northeast,148470.0,40.84,Yonkers,Other City,41.179269,-73.188786
+New Britain,CT,Northeast,74212.0,0.0,New York,Major Metro (>2M),41.66121,-72.779542
+Waterbury,CT,Northeast,114480.0,61.88,Yonkers,Other City,41.553809,-73.043836
+Holyoke,MA,Northeast,38210.0,41.48,Worcester,Other City,42.207118,-72.607585
+Lawrence,MA,Northeast,88067.0,24.53,Boston,Other City,42.707035,-71.163114
+Fall River,MA,Northeast,93638.0,45.75,Boston,Other City,41.701064,-71.154637
+New Bedford,MA,Northeast,100620.0,0.0,New York,Major Metro (>2M),41.636215,-70.934205
+Camden,NJ,Northeast,71799.0,2.46,Philadelphia,Other City,39.94484,-75.119891
+Atlantic City,NJ,Northeast,38487.0,56.69,Philadelphia,Other City,39.364285,-74.422935
+Bridgeton,NJ,Northeast,26895.0,36.42,Philadelphia,Other City,39.427337,-75.234077
+Passaic,NJ,Northeast,70048.0,22.74,Newark,Other City,41.046186,-74.317793
+Paterson,NJ,Northeast,157864.0,12.49,Newark,Other City,40.916765,-74.171811
+Trenton,NJ,Northeast,90055.0,28.09,Philadelphia,Other City,40.220307,-74.7659
+Rochester,NY,Northeast,210992.0,224.18,Pittsburgh,Large Metro (>500k),43.157285,-77.615214
+Syracuse,NY,Northeast,146134.0,74.3,Rochester,Other City,43.048122,-76.147424
+Albany,NY,Northeast,99692.0,103.34,Worcester,Other City,42.651167,-73.754968
+Binghamton,NY,Northeast,47617.0,113.17,Rochester,Other City,42.098698,-75.912519
+Troy,NY,Northeast,51268.0,101.73,Worcester,Other City,42.728412,-73.691788
+Schenectady,NY,Northeast,68476.0,115.55,Worcester,Other City,42.814243,-73.939569
+Niagara Falls,NY,Northeast,48502.0,16.8,Buffalo,Other City,43.084841,-79.070179
+Erie,PA,Northeast,94826.0,80.8,Buffalo,Other City,42.129471,-80.085269
+Reading,PA,Northeast,94601.0,48.25,Philadelphia,Other City,40.335345,-75.927949
+Scranton,PA,Northeast,76119.0,90.6,Newark,Other City,41.408687,-75.662129
+Wilkes-Barre,PA,Northeast,44123.0,96.07,Newark,Other City,41.246482,-75.881732
+York,PA,Northeast,44782.0,0.0,New York,Major Metro (>2M),39.962493,-76.727699
+Harrisburg,PA,Northeast,50055.0,68.89,Baltimore,Other City,40.266311,-76.886112
+Allentown,PA,Northeast,125292.0,47.66,Philadelphia,Other City,40.602255,-75.471611
+Harvey,IL,Midwest,20035.0,18.52,Chicago,Other City,41.610034,-87.646713
+Kankakee,IL,Midwest,24795.0,50.21,Aurora,Other City,41.12539,-87.848682
+Rockford,IL,Midwest,148173.0,53.19,Aurora,Other City,42.271394,-89.093966
+Danville,IL,Midwest,29100.0,81.97,Indianapolis,Other City,40.125222,-87.630461
+Alton,IL,Midwest,25642.0,18.22,St. Louis,Other City,38.890858,-90.184309
+East St. Louis,IL,Midwest,18796.0,0.0,St. Louis,Major Metro (>2M),38.626867,-90.159707
+Decatur,IL,Midwest,70975.0,67.5,Peoria,Other City,39.845416,-88.952415
+Peoria,IL,Midwest,22552.0,130.68,Chicago,Large Metro (>500k),40.693861,-89.589101
+Gary,IN,Midwest,69136.0,24.33,Chicago,Other City,41.602096,-87.337065
+East Chicago,IN,Midwest,26363.0,0.0,Chicago,Major Metro (>2M),41.639786,-87.454847
+Muncie,IN,Midwest,65167.0,50.38,Indianapolis,Other City,40.193689,-85.386527
+Terre Haute,IN,Midwest,58599.0,70.16,Indianapolis,Other City,39.466702,-87.413912
+Marion,IN,Midwest,27528.0,45.1,Fort Wayne,Other City,40.558374,-85.659144
+Anderson,IN,Midwest,55011.0,34.42,Indianapolis,Other City,40.10532,-85.680254
+Hammond,IN,Midwest,77390.0,18.84,Chicago,Other City,41.617396,-87.522011
+South Bend,IN,Midwest,103084.0,71.2,Fort Wayne,Other City,41.683381,-86.250007
+Flint,MI,Midwest,81863.0,50.83,Ann Arbor,Other City,43.016169,-83.690021
+Saginaw,MI,Midwest,44316.0,79.33,Ann Arbor,Other City,43.420039,-83.949037
+Pontiac,MI,Midwest,61965.0,24.65,Detroit,Other City,42.638922,-83.291047
+Battle Creek,MI,Midwest,52469.0,50.89,Grand Rapids,Other City,42.319255,-85.182427
+Kalamazoo,MI,Midwest,73342.0,46.55,Grand Rapids,Other City,42.291707,-85.587229
+Muskegon,MI,Midwest,38286.0,34.8,Grand Rapids,Other City,43.234181,-86.248392
+Jackson,MI,Midwest,31420.0,35.1,Ann Arbor,Other City,42.241647,-84.425589
+Youngstown,OH,Midwest,60048.0,45.29,Akron,Other City,41.103579,-80.652016
+Dayton,OH,Midwest,137305.0,48.38,Cincinnati,Other City,39.758948,-84.191607
+Canton,OH,Midwest,70589.0,20.92,Akron,Other City,40.798546,-81.374951
+Lorain,OH,Midwest,65138.0,29.75,Cleveland,Other City,41.263355,-82.173475
+Mansfield,OH,Midwest,47630.0,56.72,Akron,Other City,40.75839,-82.515447
+Warren,OH,Midwest,39204.0,28.19,Cincinnati,Other City,39.420398,-84.180897
+Lima,OH,Midwest,35555.0,59.0,Fort Wayne,Other City,40.739978,-84.105006
+Racine,WI,Midwest,77453.0,22.13,Milwaukee,Other City,42.731376,-87.783477
+Beloit,WI,Midwest,36642.0,43.27,Madison,Other City,42.508327,-89.031784
+St. Joseph,MO,Midwest,72198.0,0.0,St. Louis,Major Metro (>2M),39.768605,-94.846632
+Florissant,MO,Midwest,52167.0,13.19,St. Louis,Other City,38.791968,-90.32278
+Waterloo,IA,Midwest,67256.0,90.27,Des Moines,Other City,42.498275,-92.332874
+Topeka,KS,Midwest,126431.0,54.37,Overland Park,Other City,39.049011,-95.677556
+Birmingham,AL,South,200431.0,140.07,Atlanta,Large Metro (>500k),33.520682,-86.802433
+Anniston,AL,South,21502.0,57.03,Birmingham,Other City,33.662482,-85.828322
+Bessemer,AL,South,25890.0,12.01,Birmingham,Other City,33.401777,-86.954437
+Gadsden,AL,South,33881.0,57.17,Birmingham,Other City,34.012832,-86.003025
+Selma,AL,South,17875.0,42.23,Montgomery,Other City,32.407863,-87.020747
+Pine Bluff,AR,South,41172.0,39.59,Little Rock,Other City,34.222888,-92.004334
+West Memphis,AR,South,24351.0,240.01,St. Louis,Large Metro (>500k),35.14648,-90.184539
+Fort Smith,AR,South,89315.0,225.54,Dallas,Large Metro (>500k),35.388034,-94.426501
+Albany,GA,South,68926.0,78.0,Columbus,Other City,31.578206,-84.155681
+East Point,GA,South,38113.0,5.63,Atlanta,Other City,33.679553,-84.439372
+Griffin,GA,South,23485.0,35.34,Atlanta,Other City,33.246781,-84.26409
+Macon,GA,South,,76.36,Atlanta,Other City,32.840695,-83.632402
+Monroe,LA,South,47631.0,95.41,Shreveport,Other City,32.502547,-92.116219
+Alexandria,LA,South,45133.0,95.41,Baton Rouge,Other City,31.311946,-92.445356
+New Iberia,LA,South,28363.0,0.0,New York,Major Metro (>2M),30.003536,-91.818729
+Baton Rouge,LA,South,225500.0,254.95,Houston,Large Metro (>500k),30.449416,-91.186966
+Jackson,MS,South,153271.0,140.49,Baton Rouge,Other City,32.299869,-90.183041
+Greenville,MS,South,29495.0,115.82,Little Rock,Other City,33.411105,-91.063586
+Meridian,MS,South,34990.0,121.47,Mobile,Other City,32.36431,-88.703656
+Vicksburg,MS,South,21337.0,132.26,Baton Rouge,Other City,32.352806,-90.877734
+Hattiesburg,MS,South,48466.0,86.02,Mobile,Other City,31.327119,-89.290339
+Gulfport,MS,South,72524.0,65.22,New Orleans,Other City,30.36742,-89.092816
+Rocky Mount,NC,South,54260.0,48.6,Raleigh,Other City,35.942383,-77.795695
+High Point,NC,South,114120.0,14.41,Greensboro,Other City,35.955692,-80.005318
+Goldsboro,NC,South,33566.0,45.41,Raleigh,Other City,35.384884,-77.992765
+Spartanburg,SC,South,38301.0,64.59,Charlotte,Other City,34.949801,-81.932016
+Florence,SC,South,39931.0,77.67,Fayetteville,Other City,34.198444,-79.767166
+Sumter,SC,South,43046.0,94.5,Charlotte,Other City,33.920435,-80.341469
+Jackson,TN,South,67993.0,76.55,Memphis,Other City,35.614445,-88.817742
+Huntington,WV,South,46637.0,110.44,Columbus,Large Metro (>500k),38.41925,-82.445154
+Charleston,WV,South,48415.0,157.69,Lexington,Other City,38.3506,-81.633281
+Portsmouth,VA,South,97384.0,1.45,Norfolk,Other City,36.832008,-76.297699
+Petersburg,VA,South,33261.0,117.52,Washington,Large Metro (>500k),37.227928,-77.401927
+Danville,VA,South,42507.0,41.97,Greensboro,Other City,36.587988,-79.391671
+Barstow,CA,West,25235.0,60.32,Fontana,Other City,34.898621,-117.024431
+Bell Gardens,CA,West,39263.0,7.82,Los Angeles,Other City,33.969456,-118.150395
+Selma,CA,West,24576.0,15.07,Fresno,Other City,36.570784,-119.612077
+Cudahy,CA,West,22657.0,7.11,Los Angeles,Other City,33.962058,-118.183539
+Las Cruces,NM,West,111273.0,0.0,Las Vegas,Major Metro (>2M),32.314035,-106.779807
+Gallup,NM,West,21672.0,122.2,Albuquerque,Other City,35.528351,-108.743907
+Roswell,NM,West,48035.0,154.57,Lubbock,Other City,33.394328,-104.522952
+Beaumont,TX,South,114573.0,79.45,Houston,Other City,30.082934,-94.098428
+Port Arthur,TX,South,55897.0,86.63,Houston,Large Metro (>500k),29.871658,-93.93323
+Tupelo,MS,South,37939.0,98.22,Memphis,Other City,34.257607,-88.703386
+Weirton,WV,South,18971.0,31.45,Pittsburgh,Other City,40.40024,-80.589979
+Enid,OK,South,50961.0,67.21,Oklahoma City,Other City,36.396762,-97.879134
+McAllen,TX,South,142722.0,50.08,Brownsville,Other City,26.204114,-98.23006
+Batesville,TX,South,1124.0,75.33,San Antonio,Other City,28.951335,-99.617564
+Uniontown,AL,South,1754.0,71.2,Montgomery,Other City,32.44958,-87.514169
+Tchula,MS,South,2274.0,135.91,Memphis,Other City,33.182903,-90.222863
+Eutaw,AL,South,2890.0,78.42,Birmingham,Other City,32.840685,-87.887514
+Cairo,IL,Midwest,1510.0,106.05,Clarksville,Other City,37.005796,-89.177245
+East Palestine,OH,Midwest,4723.0,39.44,Pittsburgh,Other City,40.833951,-80.540347
+Benton Harbor,MI,Midwest,9101.0,62.72,Chicago,Other City,42.116706,-86.454189
+Highland Park,MI,Midwest,9032.0,5.74,Detroit,Other City,42.405598,-83.096583
+Chester,PA,Northeast,33048.0,31.92,Philadelphia,Large Metro (>500k),39.982931,-75.765242
+Braddock,PA,Northeast,1814.0,7.2,Pittsburgh,Other City,40.403402,-79.868382
+Wilmington,DE,South,71034.0,24.79,Philadelphia,Other City,39.745947,-75.546589
+Johnstown,PA,Northeast,18429.0,57.21,Pittsburgh,Other City,40.326741,-78.92197
+Steubenville,OH,Midwest,18175.0,33.13,Pittsburgh,Other City,40.360071,-80.615103
+Port Huron,MI,Midwest,28881.0,54.35,Detroit,Large Metro (>500k),42.976085,-82.433374
+Lawton,OK,South,91023.0,77.57,Oklahoma City,Other City,34.605198,-98.395228
+Pharr,TX,South,79434.0,47.2,Brownsville,Other City,26.194796,-98.183622
+Sugar Land,TX,South,110077.0,18.66,Houston,Other City,29.619679,-95.634946
+Juneau,AK,West,32108.0,892.51,Seattle,Other City,58.301961,-134.419675
+Johnson City,TN,South,70720.0,91.05,Knoxville,Other City,36.316767,-82.352903
+Plantation,FL,South,93130.0,9.41,Pembroke Pines,Other City,26.127586,-80.233104
+Germantown,TN,South,41094.0,14.21,Memphis,Other City,35.086758,-89.810086
+Taylor,MI,Midwest,62937.0,13.06,Detroit,Other City,42.240872,-83.269651
+Lowell,MA,Northeast,114737.0,23.23,Boston,Other City,42.641444,-71.308533
+Vallejo,CA,West,125132.0,24.38,San Francisco,Other City,38.104086,-122.256637
+Burlington,VT,Northeast,44646.0,168.51,Worcester,Other City,44.47616,-73.212906
+Cedar Falls,IA,Midwest,40686.0,87.96,Des Moines,Other City,42.536181,-92.447758
+Conway,AR,South,65159.0,25.12,Little Rock,Other City,35.089193,-92.43984
+Boynton Beach,FL,South,80068.0,36.09,Hollywood,Other City,26.528914,-80.058141
+Kearney,NE,Midwest,33809.0,125.09,Lincoln,Other City,40.699478,-99.081858
+Federal Way,WA,West,99614.0,6.47,Tacoma,Other City,47.313494,-122.33931
+Mesquite,TX,South,149439.0,10.32,Garland,Other City,32.76661,-96.599472
+Clifton,NJ,Northeast,89451.0,8.48,Newark,Other City,40.858433,-74.163755
+Elyria,OH,Midwest,52780.0,23.3,Cleveland,Other City,41.367319,-82.107358
+Rapid City,SD,Midwest,75632.0,313.08,Denver,Other City,44.080604,-103.228023
+Maple Grove,MN,Midwest,70110.0,12.02,Minneapolis,Other City,45.098498,-93.441922
+Clearwater,FL,South,116984.0,16.79,St. Petersburg,Other City,27.965853,-82.800103
+Woodbury,MN,Midwest,75549.0,8.0,Saint Paul,Other City,44.919896,-92.933945
+Nashua,NH,Northeast,90943.0,34.91,Boston,Other City,42.765625,-71.467703
+Mount Vernon,NY,Northeast,72817.0,3.4,Yonkers,Other City,40.912509,-73.83865
+Albany,OR,West,56348.0,21.44,Salem,Other City,44.636507,-123.105932
+Bangor,ME,Northeast,31705.0,203.92,Boston,Other City,44.801626,-68.771329
+Malden,MA,Northeast,65463.0,4.63,Boston,Other City,42.426848,-71.068374
+Renton,WA,West,105355.0,10.6,Seattle,Other City,47.479908,-122.20345
+Casper,WY,West,58631.0,225.63,Denver,Other City,42.850119,-106.325138
+Melbourne,FL,South,84982.0,56.68,Orlando,Other City,28.078503,-80.607791
+Springfield,OH,Midwest,58645.0,43.17,Columbus,Large Metro (>500k),39.923405,-83.810138
+Mission,TX,South,85755.0,55.83,Brownsville,Other City,26.215907,-98.325293
+Loveland,CO,West,76500.0,45.66,Denver,Other City,40.397761,-105.07498
+Springdale,AR,South,86705.0,84.42,Springfield,Other City,36.186744,-94.128814
+Pasadena,TX,South,150620.0,10.77,Houston,Other City,29.691075,-95.209208
+Burlington,NC,South,56951.0,19.89,Greensboro,Other City,36.095692,-79.437799
+Council Bluffs,IA,Midwest,62670.0,4.3,Omaha,Other City,41.258841,-95.851948
+Portland,ME,Northeast,68280.0,0.0,Portland,Major Metro (>2M),43.657361,-70.258662
+College Station,TX,South,120451.0,83.08,Houston,Other City,30.618394,-96.345599
+Des Plaines,IL,Midwest,60087.0,17.42,Chicago,Large Metro (>500k),42.041582,-87.887392
+Norman,OK,South,127701.0,17.44,Oklahoma City,Other City,35.222572,-97.439482
+Cary,NC,South,174880.0,8.06,Raleigh,Other City,35.788289,-78.781208
+Berkeley,CA,West,121385.0,10.39,San Francisco,Other City,37.870839,-122.272863
+Broken Arrow,OK,South,114237.0,13.29,Tulsa,Other City,36.052599,-95.790819
+Laramie,WY,West,31735.0,113.03,Denver,Other City,41.311644,-105.591788
+Annapolis,MD,South,40719.0,22.44,Baltimore,Other City,38.97864,-76.492786
+Newton,MA,Northeast,88453.0,7.86,Boston,Other City,42.337041,-71.209221
+Temecula,CA,West,110114.0,24.58,Oceanside,Other City,33.494635,-117.147366
+West Palm Beach,FL,South,117588.0,42.75,Port St. Lucie,Other City,26.715364,-80.053294
+Miramar,FL,South,135158.0,4.13,Pembroke Pines,Other City,25.987314,-80.232271
+Carlsbad,CA,West,114745.0,3.1,Oceanside,Other City,33.158093,-117.350597
+Bentonville,AR,South,54513.0,76.86,Springfield,Other City,36.372861,-94.208787
+Coral Springs,FL,South,133801.0,18.5,Pembroke Pines,Other City,26.271192,-80.270604
+Lafayette,IN,Midwest,70828.0,59.39,Indianapolis,Other City,40.419123,-86.891901
+Taunton,MA,Northeast,59436.0,31.67,Boston,Other City,41.901926,-71.093148
+Pasco,WA,West,77274.0,126.27,Spokane,Other City,46.230674,-119.0921
+Columbia,SC,South,136754.0,66.89,Augusta,Other City,34.000754,-81.035231
+Murrieta,CA,West,111899.0,26.33,Moreno Valley,Other City,33.560832,-117.210656
+Janesville,WI,Midwest,65669.0,33.08,Madison,Other City,42.682977,-89.022679
+Kennewick,WA,West,83823.0,128.28,Spokane,Other City,46.208707,-119.119919
+Evanston,IL,Midwest,77181.0,11.99,Chicago,Other City,42.047004,-87.684605
+Oshkosh,WI,Midwest,66373.0,74.89,Milwaukee,Other City,44.020692,-88.540857
+West Allis,WI,Midwest,59907.0,5.32,Milwaukee,Other City,43.016681,-88.007031
+Suffolk,VA,South,94856.0,16.65,Chesapeake,Other City,36.728134,-76.583468
+Lake Havasu City,AZ,West,57294.0,113.66,Henderson,Other City,34.47753,-114.337997
+West Covina,CA,West,108173.0,16.05,Anaheim,Other City,34.068621,-117.938953
+Meridian,ID,West,119872.0,9.54,Boise,Other City,43.608629,-116.392326
+Woodbridge,NJ,Northeast,20927.0,13.88,Newark,Other City,40.55418,-74.286001
+Bryan,TX,South,84820.0,86.6,Austin,Other City,30.674364,-96.369963
+Ames,IA,Midwest,66265.0,29.42,Des Moines,Other City,42.026757,-93.617045
+Missoula,MT,West,74627.0,170.27,Spokane,Other City,46.870105,-113.995267
+Clovis,NM,West,38453.0,96.22,Lubbock,Other City,34.405472,-103.205071
+Sheboygan,WI,Midwest,49805.0,46.55,Milwaukee,Other City,43.712897,-87.937043
+Stamford,CT,Northeast,135413.0,20.62,Yonkers,Other City,41.05343,-73.538734
+Concord,NC,South,105335.0,19.47,Charlotte,Other City,35.409418,-80.580005
+Baytown,TX,South,84449.0,23.65,Houston,Other City,29.735505,-94.977427
+Lewisville,TX,South,125028.0,16.22,Irving,Other City,33.046233,-96.994174
+The Woodlands,TX,South,118402.0,29.58,Houston,Other City,30.173419,-95.504686
+Valdosta,GA,South,55266.0,65.59,Tallahassee,Other City,30.832702,-83.278485
+Grand Prairie,TX,South,197279.0,11.88,Dallas,Large Metro (>500k),32.745964,-96.997785
+Corvallis,OR,West,60050.0,28.41,Salem,Other City,44.564566,-123.262044
+Bayonne,NJ,Northeast,70497.0,5.05,Jersey City,Other City,40.668714,-74.114309
+Great Falls,MT,West,60373.0,286.85,Spokane,Other City,47.504885,-111.29189
+Jonesboro,AR,South,78379.0,59.98,Memphis,Other City,35.834809,-90.70453
+Sierra Vista,AZ,West,45212.0,61.23,Tucson,Other City,31.564769,-110.274299
+St. George,UT,West,96174.0,0.0,St. Louis,Major Metro (>2M),37.109877,-113.583206
+Abilene,TX,South,126356.0,145.09,Lubbock,Other City,32.44645,-99.747591
+Hoboken,NJ,Northeast,58754.0,1.85,Jersey City,Other City,40.743307,-74.032375
+Greenville,NC,South,87894.0,72.1,Raleigh,Other City,35.613224,-77.372459
+Asheville,NC,South,93695.0,80.97,Knoxville,Other City,35.595363,-82.550841
+Covington,KY,South,40923.0,1.38,Cincinnati,Other City,39.083171,-84.510755
+Longmont,CO,West,98282.0,30.12,Denver,Other City,40.167212,-105.101928
+Lee's Summit,MO,Midwest,101728.0,16.31,Overland Park,Other City,38.910716,-94.38213
+Sioux City,IA,Midwest,85469.0,232.47,Minneapolis,Large Metro (>500k),42.496682,-96.405878
+Kissimmee,FL,South,78478.0,17.06,Orlando,Other City,28.291899,-81.407584
+Bellingham,WA,West,91353.0,79.62,Seattle,Other City,48.754401,-122.478836
+Greenwich,CT,Northeast,14051.0,15.59,Yonkers,Other City,41.026486,-73.62846
+Bethlehem,PA,Northeast,76555.0,47.27,Philadelphia,Other City,40.617891,-75.378652
+Victoria,TX,South,65481.0,73.59,Corpus Christi,Other City,28.802644,-96.976631
+Cranston,RI,Northeast,82691.0,38.28,Worcester,Other City,41.779588,-71.436681
+Burbank,CA,West,106389.0,4.0,Glendale,Other City,34.181209,-118.307201
+Bend,OR,West,99442.0,88.2,Eugene,Other City,44.058173,-121.31531
+Appleton,WI,Midwest,75133.0,88.05,Milwaukee,Other City,44.261397,-88.406974
+Royal Oak,MI,Midwest,58053.0,12.03,Detroit,Other City,42.48948,-83.144649
+Everett,WA,West,110847.0,26.37,Seattle,Other City,47.979344,-122.212701
+Lancaster,PA,Northeast,57970.0,54.1,Baltimore,Large Metro (>500k),40.037996,-76.305671
+Farmington,NM,West,46457.0,143.06,Albuquerque,Other City,36.729115,-108.205445
+Hilo,HI,West,47627.0,211.03,Honolulu,Other City,19.707373,-155.08158
+Daytona Beach,FL,South,73329.0,51.11,Orlando,Other City,29.210815,-81.022833
+Yuma,AZ,West,96314.0,143.73,Chula Vista,Other City,32.725422,-114.619809
+Ann Arbor,MI,Midwest,122216.0,36.16,Detroit,Large Metro (>500k),42.281372,-83.748462
+Eden Prairie,MN,Midwest,63623.0,13.2,Minneapolis,Other City,44.854686,-93.470786
+Wheaton,IL,Midwest,53673.0,13.0,Aurora,Other City,41.864696,-88.110171
+White Plains,NY,Northeast,59421.0,10.04,Yonkers,Other City,41.033986,-73.76291
+Dearborn,MI,Midwest,108414.0,6.71,Detroit,Other City,42.32226,-83.176315
+Palo Alto,CA,West,29520.0,26.88,San Francisco,Other City,37.444329,-122.159847
+Lake Charles,LA,South,82430.0,122.23,Baton Rouge,Other City,30.23051,-93.216981
+Deerfield Beach,FL,South,86455.0,21.37,Hollywood,Other City,26.318342,-80.099631
+Fairfield,CA,West,119420.0,37.44,Sacramento,Other City,38.249358,-122.039966
+Norwalk,CA,West,101893.0,11.01,Anaheim,Other City,33.90928,-118.084917
+Boulder,CO,West,106598.0,24.16,Denver,Other City,40.014986,-105.270545
+Skokie,IL,Midwest,67076.0,12.01,Chicago,Other City,42.026297,-87.752107
+Alexandria,VA,South,157594.0,7.06,Washington,Other City,38.80511,-77.047023
+Meriden,CT,Northeast,60556.0,70.63,Yonkers,Other City,41.538153,-72.807044
+Largo,FL,South,82541.0,13.28,St. Petersburg,Other City,27.909467,-82.787324
+Alameda,CA,West,77565.0,30.72,San Francisco,Other City,37.609029,-121.899142
+Waukesha,WI,Midwest,70945.0,20.61,Milwaukee,Other City,43.062254,-88.312389
+Milford,CT,Northeast,50664.0,48.32,Yonkers,Other City,41.222222,-73.05706
+Wichita Falls,TX,South,102482.0,125.4,Dallas,Large Metro (>500k),33.900457,-98.502078
+Beaverton,OR,West,97554.0,6.39,Portland,Other City,45.487172,-122.80378
+Novi,MI,Midwest,65870.0,19.43,Ann Arbor,Other City,42.48059,-83.475491
+Bartlett,TN,South,57481.0,10.61,Memphis,Other City,35.204533,-89.873975
+Tyler,TX,South,106440.0,87.07,Garland,Other City,32.35126,-95.301062
+Beavercreek,OH,Midwest,46576.0,48.22,Cincinnati,Other City,39.709226,-84.063269
+Alpharetta,GA,South,65884.0,23.14,Atlanta,Other City,34.075596,-84.294596
+Shoreline,WA,West,58673.0,10.4,Seattle,Other City,47.756467,-122.34375
+Concord,NH,Northeast,44049.0,63.33,Boston,Other City,43.207178,-71.537476
+San Mateo,CA,West,104165.0,0.0,San Francisco,Major Metro (>2M),37.496904,-122.333057
+North Miami,FL,South,59854.0,0.0,Miami,Major Metro (>2M),25.890095,-80.186714
+Santa Cruz,CA,West,61367.0,59.23,San Francisco,Large Metro (>500k),36.974363,-122.029467
+Noblesville,IN,Midwest,70442.0,20.63,Indianapolis,Other City,40.046088,-86.013985
+Weymouth,MA,Northeast,57300.0,11.38,Boston,Other City,42.221219,-70.939162
+Sitka,AK,West,8462.0,851.54,Seattle,Other City,57.052497,-135.337612
+Prescott,AZ,West,46054.0,78.52,Scottsdale,Other City,34.539984,-112.468812
+Chico,CA,West,102790.0,81.23,Sacramento,Other City,39.728494,-121.837478
+West Des Moines,IA,Midwest,68744.0,175.47,Kansas City,Large Metro (>500k),41.564448,-93.759406
+Troy,MI,Midwest,87170.0,19.66,Detroit,Other City,42.605589,-83.14993
+Owensboro,KY,South,60019.0,80.96,Louisville,Other City,37.774215,-87.11333
+Lenexa,KS,Midwest,57497.0,6.19,Overland Park,Other City,38.969746,-94.784584
+Waltham,MA,Northeast,64711.0,9.11,Boston,Other City,42.376238,-71.235564
+Newark,DE,South,30655.0,36.33,Philadelphia,Large Metro (>500k),39.682836,-75.751568
+Hackensack,NJ,Northeast,45758.0,8.05,Yonkers,Other City,40.887078,-74.041067
+Aberdeen,SD,Midwest,28388.0,158.39,Sioux Falls,Other City,45.464981,-98.487813
+Kingsport,TN,South,55415.0,86.21,Knoxville,Other City,36.550238,-82.559429
+Pompano Beach,FL,South,111790.0,15.68,Hollywood,Other City,26.23786,-80.124767
+Vineland,NJ,Northeast,60796.0,33.02,Philadelphia,Other City,39.486278,-75.025426
+Miami Gardens,FL,South,111618.0,0.0,Miami,Major Metro (>2M),25.942038,-80.245604
+Helena,MT,West,1829.0,264.51,Spokane,Other City,46.592742,-112.036277
+Middletown,OH,Midwest,50514.0,29.11,Cincinnati,Other City,39.516644,-84.404173
+Marysville,WA,West,70847.0,31.62,Seattle,Other City,48.051743,-122.176821
+Taylorsville,UT,West,59729.0,6.9,Salt Lake City,Other City,40.667635,-111.938803
+Hoffman Estates,IL,Midwest,51744.0,23.09,Aurora,Other City,42.042726,-88.079278
+Rochester,MN,Midwest,120848.0,76.9,Minneapolis,Large Metro (>500k),44.023439,-92.463018
+Davie,FL,South,105821.0,5.67,Pembroke Pines,Other City,26.062866,-80.233104
+Dover,DE,South,38879.0,58.07,Philadelphia,Other City,39.158168,-75.524368
+Coon Rapids,MN,Midwest,63296.0,13.6,Minneapolis,Other City,45.172892,-93.30239
+Bossier City,LA,South,62971.0,1.16,Shreveport,Other City,32.515887,-93.733654
+Lakewood,OH,Midwest,50605.0,5.52,Cleveland,Other City,41.481993,-81.798191
+Palm Coast,FL,South,91082.0,70.62,Orlando,Other City,29.554143,-81.220767
+San Rafael,CA,West,60891.0,0.0,San Francisco,Major Metro (>2M),37.974779,-122.531669
+Costa Mesa,CA,West,111490.0,4.66,Irvine,Other City,33.663339,-117.903317
+Greenwood,IN,Midwest,63579.0,10.98,Indianapolis,Other City,39.613699,-86.109543
+Lawrence,IN,Midwest,49218.0,56.6,Louisville,Other City,38.84004,-86.488072
+Blaine,MN,Midwest,70047.0,12.72,Minneapolis,Other City,45.160799,-93.234949
+Union City,NJ,Northeast,67258.0,4.38,Jersey City,Other City,40.779545,-74.023751
+East Orange,NJ,Northeast,68879.0,2.98,Newark,Other City,40.76424,-74.215011
+Hamilton,OH,Midwest,63149.0,7.56,Cincinnati,Other City,39.208535,-84.550187
+Fairbanks,AK,West,32496.0,1520.6,Seattle,Other City,64.837845,-147.716675
+Burnsville,MN,Midwest,64075.0,14.57,Minneapolis,Other City,44.767057,-93.277389
+Savannah,GA,South,147583.0,109.96,Augusta,Other City,32.079007,-81.092134
+Kenosha,WI,Midwest,99493.0,31.65,Milwaukee,Other City,42.584677,-87.821226
+Kokomo,IN,Midwest,59534.0,49.56,Indianapolis,Other City,40.486444,-86.133635
+Lafayette,LA,South,121706.0,52.0,Baton Rouge,Other City,30.226219,-92.01782
+Downey,CA,West,113052.0,10.12,Los Angeles,Other City,33.940444,-118.129285
+Provo,UT,West,114400.0,38.37,Salt Lake City,Other City,40.233729,-111.658709
+Richardson,TX,South,118063.0,5.25,Plano,Other City,32.948179,-96.729721
+Biloxi,MS,South,49141.0,54.56,Mobile,Other City,30.400763,-88.889382
+Dothan,AL,South,70699.0,85.46,Tallahassee,Other City,31.223728,-85.393438
+Sioux Falls,SD,Midwest,193401.0,198.21,Minneapolis,Large Metro (>500k),43.547601,-96.729363
+Greeley,CO,West,107949.0,49.5,Denver,Other City,40.423314,-104.709132
+Redding,CA,West,93327.0,146.36,Sacramento,Other City,40.586356,-122.391675
+Palatine,IL,Midwest,67223.0,26.66,Chicago,Other City,42.11055,-88.04343
+Gaithersburg,MD,South,69016.0,18.12,Washington,Other City,39.139919,-77.192921
+McKinney,TX,South,196160.0,30.87,Dallas,Large Metro (>500k),33.19765,-96.615447
+Waukegan,IL,Midwest,89435.0,34.86,Chicago,Other City,42.360227,-87.831816
+Frisco,TX,South,202075.0,11.14,McKinney,Other City,33.1506,-96.823818
+Schaumburg,IL,Midwest,77571.0,22.44,Aurora,Other City,42.033361,-88.083406
+Wasilla,AK,West,9267.0,1436.9,Seattle,Other City,61.582422,-149.442563
+Hillsboro,OR,West,106612.0,15.13,Portland,Other City,45.522894,-122.989827
+Rock Hill,SC,South,74170.0,23.25,Charlotte,Other City,34.924867,-81.025078
+Hendersonville,TN,South,61589.0,216.97,Atlanta,Large Metro (>500k),36.304918,-86.621443
+O'Fallon,MO,Midwest,91825.0,29.47,St. Louis,Other City,38.79025,-90.703329
+Moore,OK,South,62685.0,9.07,Oklahoma City,Other City,35.338325,-97.486705
+Berwyn,IL,Midwest,56556.0,8.66,Chicago,Other City,41.850587,-87.793668
+Mishawaka,IN,Midwest,50899.0,67.4,Fort Wayne,Other City,41.661164,-86.180703
+Ankeny,IA,Midwest,68392.0,9.08,Des Moines,Other City,41.73208,-93.605092
+Dearborn Heights,MI,Midwest,62474.0,11.65,Detroit,Other City,42.336982,-83.273263
+Iowa City,IA,Midwest,74878.0,107.73,Des Moines,Other City,41.661256,-91.529911
+Manchester,CT,Northeast,37015.0,49.7,Worcester,Other City,41.783402,-72.523197
+League City,TX,South,113469.0,24.02,Houston,Other City,29.507454,-95.09493
+Edison,NJ,Northeast,,19.58,Newark,Other City,40.518157,-74.411393
+Pueblo,CO,West,111430.0,40.88,Colorado Springs,Other City,38.263995,-104.614187
+Round Rock,TX,South,120465.0,17.07,Austin,Other City,30.508592,-97.678806
+Rogers,AR,South,69961.0,75.75,Springfield,Other City,36.334857,-94.119382
+Conroe,TX,South,92475.0,38.34,Houston,Other City,30.311877,-95.456051
+Oak Lawn,IL,Midwest,57665.0,13.31,Chicago,Other City,41.710866,-87.758108
+Cuyahoga Falls,OH,Midwest,50916.0,4.23,Akron,Other City,41.136273,-81.482812
+Somerville,MA,Northeast,80464.0,2.81,Boston,Other City,42.387597,-71.099497
+Orem,UT,West,97100.0,33.56,Salt Lake City,Other City,40.29816,-111.694431
+Independence,MO,Midwest,122218.0,8.87,Kansas City,Other City,39.092479,-94.413792
+New Rochelle,NY,Northeast,80828.0,0.0,New York,Major Metro (>2M),40.911539,-73.782636
+Oak Park,IL,Midwest,53834.0,8.23,Chicago,Other City,41.887814,-87.788762
+Santa Fe,NM,West,87617.0,284.21,Denver,Large Metro (>500k),35.68761,-105.938456
+Lewiston,ME,Northeast,37577.0,127.33,Boston,Other City,44.099072,-70.21771
+Bowling Green,KY,South,72385.0,60.05,Clarksville,Other City,36.99292,-86.442868
+Manchester,NH,Northeast,115037.0,48.28,Boston,Other City,42.99564,-71.454789
+Murfreesboro,TN,South,153487.0,184.06,Atlanta,Large Metro (>500k),35.84604,-86.39211
+Hobbs,NM,West,39782.0,95.64,Lubbock,Other City,32.702702,-103.13553
+Kent,WA,West,135169.0,13.59,Tacoma,Other City,47.38269,-122.227027
+Southfield,MI,Midwest,76107.0,13.31,Detroit,Other City,42.473369,-83.221873
+Madison,AL,South,56967.0,143.33,Atlanta,Large Metro (>500k),34.773681,-86.567509
+Elgin,IL,Midwest,114190.0,19.2,Aurora,Other City,42.03726,-88.281099
+Logan,UT,West,53246.0,67.04,Salt Lake City,Other City,41.731306,-111.834914
+Wyoming,MI,Midwest,76732.0,3.95,Grand Rapids,Other City,42.913258,-85.705703
+Framingham,MA,Northeast,71805.0,19.19,Boston,Other City,42.277318,-71.41659
+Fort Myers,FL,South,88699.0,97.11,Tampa,Large Metro (>500k),26.640628,-81.872308
+Auburn,AL,South,76660.0,30.56,Columbus,Other City,32.609857,-85.480783
+El Cajon,CA,West,105721.0,12.78,San Diego,Large Metro (>500k),32.794773,-116.962526
+Springfield,OR,West,61740.0,102.83,Portland,Large Metro (>500k),44.046236,-123.022029
+Dubuque,IA,Midwest,59315.0,75.42,Madison,Other City,42.500624,-90.664799
+Minot,ND,Midwest,48038.0,391.29,Sioux Falls,Other City,48.23251,-101.296273
+Wayne,NJ,Northeast,,20.33,New York,Large Metro (>500k),40.949172,-74.23768
+Hopkinsville,KY,South,31042.0,24.26,Clarksville,Other City,36.865765,-87.488953
+West Hartford,CT,Northeast,64088.0,59.44,Worcester,Other City,41.762045,-72.74204
+Shawnee,KS,Midwest,67671.0,58.85,Overland Park,Other City,39.027368,-95.762754
+Grand Forks,ND,Midwest,58935.0,271.53,Minneapolis,Large Metro (>500k),47.92521,-97.030632
+St. Clair Shores,MI,Midwest,58656.0,0.0,St. Louis,Major Metro (>2M),42.496965,-82.889096
+Lynn,MA,Northeast,100653.0,9.25,Boston,Other City,42.466763,-70.949494
+Chicopee,MA,Northeast,55441.0,42.04,Worcester,Other City,42.148769,-72.607112
+Farmington Hills,MI,Midwest,83562.0,20.0,Detroit,Other City,42.485312,-83.377155
+Inglewood,CA,West,106806.0,9.12,Los Angeles,Other City,33.9562,-118.353132
+Mount Prospect,IL,Midwest,56191.0,20.49,Chicago,Other City,42.066417,-87.937291
+Idaho Falls,ID,West,65685.0,188.43,Salt Lake City,Other City,43.488791,-112.03628
+Marietta,GA,South,61387.0,16.85,Atlanta,Other City,33.952847,-84.549615
+Manhattan,KS,Midwest,54287.0,103.14,Overland Park,Other City,39.183608,-96.571669
+Stillwater,OK,South,48644.0,51.55,Oklahoma City,Other City,36.115631,-97.058572
+Warner Robins,GA,South,80374.0,81.36,Columbus,Other City,32.620097,-83.606568
+Rockville,MD,South,67142.0,13.54,Washington,Other City,39.081798,-77.151684
+Quincy,MA,Northeast,100981.0,8.04,Boston,Other City,42.250991,-71.003737
+Simi Valley,CA,West,126153.0,14.79,Santa Clarita,Other City,34.26774,-118.753807
+Sandy Springs,GA,South,107221.0,12.09,Atlanta,Other City,33.924269,-84.378538
+Columbia,MO,Midwest,126172.0,117.38,St. Louis,Other City,38.951883,-92.333737
+St. Cloud,MN,Midwest,68910.0,0.0,St. Louis,Major Metro (>2M),45.574643,-94.120581
+Cambridge,MA,Northeast,117962.0,2.34,Boston,Other City,42.365635,-71.104002
+Fargo,ND,Midwest,127319.0,214.6,Minneapolis,Other City,46.877229,-96.789821
+Carson City,NV,West,,25.19,Reno,Other City,39.166326,-119.767037
+Deltona,FL,South,94373.0,26.87,Orlando,Other City,28.904843,-81.227312
+Yakima,WA,West,96764.0,101.96,Tacoma,Other City,46.601557,-120.510842
+Ketchikan,AK,West,8168.0,667.95,Seattle,Other City,55.34307,-131.646682
+Kannapolis,NC,South,53314.0,22.4,Charlotte,Other City,35.49796,-80.624001
+Grand Island,NE,Midwest,52822.0,235.84,Kansas City,Large Metro (>500k),40.924271,-98.338685
+Caldwell,ID,West,61212.0,24.69,Boise,Other City,43.667874,-116.689415
+Clovis,CA,West,120607.0,7.63,Fresno,Other City,36.825228,-119.702919
+Arlington Heights,IL,Midwest,76794.0,22.85,Chicago,Large Metro (>500k),42.081156,-87.980216
+Tuscaloosa,AL,South,105797.0,49.16,Birmingham,Other City,33.209561,-87.567526
+Coeur d'Alene,ID,West,54599.0,30.11,Spokane,Other City,47.674299,-116.781153
+South Jordan,UT,West,78118.0,14.16,Salt Lake City,Other City,40.558488,-111.936711
+Elizabeth,NJ,Northeast,135665.0,5.34,Newark,Other City,40.663992,-74.210701
+Centennial,CO,West,107702.0,12.59,Denver,Other City,39.579155,-104.876923
+Brooklyn Park,MN,Midwest,84951.0,9.32,Minneapolis,Other City,45.100481,-93.344358
+Olathe,KS,Midwest,142114.0,10.47,Overland Park,Other City,38.883886,-94.81887
+Plymouth,MN,Midwest,79918.0,10.07,Minneapolis,Other City,45.006515,-93.46651
+Carmel,IN,Midwest,99453.0,14.58,Indianapolis,Other City,39.978419,-86.128368
+La Crosse,WI,Midwest,52043.0,106.14,Madison,Other City,43.812284,-91.251435
+Homestead,FL,South,79996.0,26.69,Miami,Other City,25.471895,-80.47599
+Parma,OH,Midwest,80587.0,8.36,Cleveland,Other City,41.38224,-81.735569
+Whittier,CA,West,86459.0,11.75,Anaheim,Other City,33.974914,-118.033866
+Wilmington,NC,South,116933.0,77.33,Fayetteville,Other City,34.235285,-77.948728
+Brockton,MA,Northeast,104713.0,19.21,Boston,Other City,42.083433,-71.018379
+Sparks,NV,West,108025.0,3.56,Reno,Other City,39.540468,-119.748723
+Nampa,ID,West,102598.0,18.15,Boise,Other City,43.573736,-116.559631
+Arvada,CO,West,123066.0,6.43,Denver,Other City,39.80055,-105.081157
+Norwalk,CT,Northeast,91050.0,28.69,Yonkers,Other City,41.117597,-73.407897
+Franklin,TN,South,83630.0,17.09,Nashville,Other City,35.925206,-86.868942
+Sterling Heights,MI,Midwest,133744.0,17.2,Detroit,Other City,42.580312,-83.030203
+Miami Beach,FL,South,82400.0,0.0,Miami,Major Metro (>2M),25.79292,-80.135301
+Kailua,HI,West,21449.0,166.5,Honolulu,Other City,19.641941,-155.996933
+Newark,OH,Midwest,50062.0,32.4,Columbus,Large Metro (>500k),40.058121,-82.401264
+Cicero,IL,Midwest,84189.0,6.79,Chicago,Other City,41.84554,-87.75402
+Cherry Hill,NJ,Northeast,13070.0,7.25,Philadelphia,Other City,39.934835,-75.030726
+Lynchburg,VA,South,79166.0,94.18,Richmond,Other City,37.413754,-79.142246
+Winston,NC,South,,68.96,Charlotte,Large Metro (>500k),36.099813,-80.244052
+Modesto,CA,West,218308.0,70.42,Sacramento,Large Metro (>500k),37.639342,-120.996889
+Columbus,GA,South,204572.0,0.0,Columbus,Major Metro (>2M),32.461071,-84.988045
+Aurora,IL,Midwest,181405.0,36.33,Chicago,Large Metro (>500k),41.75717,-88.314754
+Oceanside,CA,West,173722.0,35.44,San Diego,Large Metro (>500k),33.19587,-117.379483
+Santa Rosa,CA,West,178221.0,48.63,San Francisco,Large Metro (>500k),38.440492,-122.714105
+Ontario,CA,West,176326.0,16.73,Riverside,Large Metro (>500k),34.065846,-117.64843
+Peoria,AZ,West,191292.0,13.11,Phoenix,Large Metro (>500k),33.580612,-112.237294
+Salem,OR,West,175754.0,43.38,Portland,Large Metro (>500k),44.939157,-123.033121
+Lancaster,CA,West,171465.0,44.94,Los Angeles,Large Metro (>500k),34.698106,-118.136615
+Corona,CA,West,158346.0,13.15,Riverside,Large Metro (>500k),33.875295,-117.566444
+Eugene,OR,West,176755.0,103.19,Portland,Large Metro (>500k),44.050505,-123.095051
+Palmdale,CA,West,166895.0,7.7,Lancaster,Other City,34.579313,-118.11711
+Salinas,CA,West,162783.0,75.8,Modesto,Other City,36.674412,-121.655037
+Springfield,MA,Northeast,155305.0,80.47,Boston,Large Metro (>500k),42.101876,-72.588673
+Fort Collins,CO,West,168758.0,58.69,Denver,Large Metro (>500k),40.587178,-105.077011
+Hayward,CA,West,160602.0,19.94,San Francisco,Other City,37.668821,-122.080796
+Pomona,CA,West,149831.0,5.81,Ontario,Other City,34.055381,-117.75175
+Escondido,CA,West,151114.0,18.02,Oceanside,Other City,33.121675,-117.081485
+Kansas City,KS,Midwest,11997.0,0.0,Kansas City,Major Metro (>2M),39.113456,-94.626497
+Sunnyvale,CA,West,154573.0,35.02,San Francisco,Other City,37.36883,-122.036349
+Torrance,CA,West,145454.0,15.85,Los Angeles,Other City,33.837139,-118.341361
+Lakewood,CO,West,156149.0,5.45,Denver,Other City,39.708574,-105.084669
+Hollywood,FL,South,152764.0,17.38,Miami,Large Metro (>500k),26.011201,-80.14949
+Naperville,IL,Midwest,149089.0,8.94,Aurora,Other City,41.77287,-88.147928
+Clarksville,TN,South,167882.0,212.74,St. Louis,Large Metro (>500k),36.527761,-87.35887
+Orange,CA,West,138728.0,0.44,Santa Ana,Other City,33.750631,-117.872231
+Pasadena,CA,West,137554.0,6.37,Glendale,Other City,34.147651,-118.144155
+Fullerton,CA,West,142280.0,2.51,Anaheim,Other City,33.870821,-117.929416
+Killeen,TX,South,153708.0,58.56,Austin,Other City,31.117144,-97.727796
+Hampton,VA,South,137217.0,12.54,Norfolk,Other City,37.026441,-76.344285
+Warren,MI,Midwest,138588.0,11.35,Detroit,Other City,42.493257,-83.006275
+Bellevue,WA,West,150606.0,6.55,Seattle,Other City,47.614422,-122.192337
+West Valley City,UT,West,138868.0,6.69,Salt Lake City,Other City,40.696789,-111.986695
+Waco,TX,South,140545.0,81.79,Arlington,Other City,31.54919,-97.147463
+Thousand Oaks,CA,West,126532.0,19.54,Oxnard,Other City,34.170561,-118.837594
+Cedar Rapids,IA,Midwest,136929.0,103.43,Des Moines,Other City,41.975887,-91.670405
+Charleston,SC,South,149960.0,129.0,Augusta,Other City,32.788436,-79.939931
+Visalia,CA,West,141466.0,39.35,Fresno,Other City,36.330228,-119.292058
+Thornton,CO,West,141799.0,9.0,Denver,Other City,39.869552,-104.985181
+Roseville,CA,West,148879.0,16.22,Sacramento,Other City,38.752124,-121.288006
+Concord,CA,West,125007.0,25.28,San Francisco,Other City,37.976852,-122.033562
+Surprise,AZ,West,145591.0,21.06,Phoenix,Other City,33.629247,-112.368143
+Victorville,CA,West,134417.0,31.68,Fontana,Other City,34.536107,-117.291156
+Evansville,IN,Midwest,116906.0,100.04,Clarksville,Other City,37.970495,-87.571564
+Santa Clara,CA,West,128058.0,38.62,San Francisco,Large Metro (>500k),37.354113,-121.955174
+Athens,GA,South,,59.96,Atlanta,Other City,33.959768,-83.376398
+Springfield,IL,Midwest,114214.0,86.17,St. Louis,Large Metro (>500k),39.799017,-89.643957
+El Monte,CA,West,108682.0,11.97,Los Angeles,Large Metro (>500k),34.075157,-118.036849
+Lansing,MI,Midwest,45403.0,51.92,Ann Arbor,Other City,42.733825,-84.55463
+Westminster,CO,West,115502.0,7.17,Denver,Other City,39.836653,-105.037205
+Odessa,TX,South,113353.0,123.04,Lubbock,Other City,31.845715,-102.367687
+West Jordan,UT,West,116383.0,10.97,Salt Lake City,Other City,40.606134,-111.939521
+Gresham,OR,West,113525.0,11.98,Portland,Other City,45.497862,-122.432988
+Billings,MT,West,117093.0,386.87,Salt Lake City,Other City,45.787496,-108.49607
+San Buenaventura (Ventura),CA,West,110358.0,0.0,San Francisco,Major Metro (>2M),34.272788,-119.260953
+Richmond,CA,West,115619.0,11.77,San Francisco,Large Metro (>500k),37.935758,-122.347748
+Antioch,CA,West,115016.0,28.6,Stockton,Other City,38.00933,-121.810693
+Green Bay,WI,Midwest,106846.0,101.88,Milwaukee,Other City,44.512638,-88.012579
+Daly City,CA,West,103648.0,6.51,San Francisco,Other City,37.690483,-122.47267
+North Charleston,SC,South,115755.0,125.46,Augusta,Other City,32.85462,-79.97481
+Santa Maria,CA,West,109543.0,139.66,Los Angeles,Large Metro (>500k),34.95313,-120.435857
+Davenport,IA,Midwest,101448.0,77.07,Peoria,Other City,41.523581,-90.577097
+Rialto,CA,West,103873.0,3.84,Fontana,Other City,34.1064,-117.370323
+Lakeland,FL,South,114404.0,31.61,Tampa,Other City,28.039465,-81.949804
+Pearland,TX,South,124478.0,14.43,Houston,Other City,29.563976,-95.28643
+Roanoke,VA,South,99213.0,82.48,Winston-Salem,Other City,37.270973,-79.941431
+Jurupa Valley,CA,West,105672.0,4.37,Riverside,Other City,33.979847,-117.451575
+Compton,CA,West,94822.0,10.88,Los Angeles,Other City,33.894927,-118.226624
+San Angelo,TX,South,99422.0,0.0,San Francisco,Major Metro (>2M),31.464969,-100.440509
+Vista,CA,West,276103.0,33.85,San Diego,Large Metro (>500k),33.202143,-117.24248
+Mission Viejo,CA,West,93233.0,11.38,Irvine,Other City,33.596568,-117.659405
+South Gate,CA,West,92381.0,7.7,Los Angeles,Other City,33.946346,-118.200981
+Livonia,MI,Midwest,94928.0,15.92,Detroit,Other City,42.36837,-83.35271
+Vacaville,CA,West,101631.0,30.93,Sacramento,Other City,38.356577,-121.987744
+Roswell,GA,South,92770.0,18.98,Atlanta,Other City,34.02332,-84.360022
+Carson,CA,West,94475.0,15.17,Los Angeles,Other City,33.832204,-118.251755
+Santa Monica,CA,West,92168.0,14.38,Los Angeles,Large Metro (>500k),34.01947,-118.491227
+Hesperia,CA,West,99878.0,23.93,Fontana,Other City,34.422036,-117.304687
+Allen,TX,South,105444.0,5.98,Plano,Other City,33.103174,-96.67055
+Rio Rancho,NM,West,104351.0,15.73,Albuquerque,Other City,35.310823,-106.684745
+Westminster,CA,West,90638.0,2.8,Garden Grove,Other City,33.757872,-117.985905
+Spokane Valley,WA,West,103761.0,236.78,Seattle,Large Metro (>500k),47.65711,-117.261394
+Lawrence,KS,Midwest,95103.0,30.44,Overland Park,Other City,38.971914,-95.23594
+Santa Barbara,CA,West,88640.0,87.32,Los Angeles,Large Metro (>500k),34.422132,-119.702667
+Sandy,UT,West,95635.0,13.1,Salt Lake City,Other City,40.571045,-111.895381
+Sunrise,FL,South,96510.0,11.29,Pembroke Pines,Other City,26.166689,-80.278757
+Boca Raton,FL,South,97980.0,24.27,Hollywood,Other City,26.358688,-80.083098
+San Marcos,CA,West,94360.0,0.0,San Francisco,Major Metro (>2M),33.1353,-117.17434
+San Leandro,CA,West,89723.0,0.0,San Francisco,Major Metro (>2M),37.72493,-122.156077
+Newport Beach,CA,West,85159.0,5.01,Huntington Beach,Other City,33.617009,-117.92944
+Edmond,OK,South,94503.0,13.39,Oklahoma City,Other City,35.657137,-97.464904
+Bloomington,MN,Midwest,89244.0,10.41,Minneapolis,Other City,44.83224,-93.320487
+Hawthorne,CA,West,86978.0,11.16,Los Angeles,Other City,33.912827,-118.342612
+Duluth,MN,Midwest,86772.0,135.03,Saint Paul,Other City,46.783829,-92.105268
+Citrus Heights,CA,West,87127.0,14.43,Sacramento,Other City,38.707125,-121.281061
+Livermore,CA,West,87154.0,32.3,Stockton,Other City,37.682058,-121.768053
+Tracy,CA,West,94027.0,16.69,Stockton,Other City,37.738551,-121.420139
+Alhambra,CA,West,82295.0,7.26,Los Angeles,Other City,34.093042,-118.12706
+Kirkland,WA,West,92015.0,7.6,Seattle,Other City,47.676538,-122.207077
+Ogden,UT,West,21065.0,32.19,Salt Lake City,Other City,41.223005,-111.973843
+Hoover,AL,South,91995.0,12.08,Birmingham,Other City,33.350293,-86.851123
+Fishers,IN,Midwest,99041.0,15.02,Indianapolis,Other City,39.955593,-86.013873
+Danbury,CT,Northeast,86456.0,39.51,Yonkers,Other City,41.394817,-73.454011
+Indio,CA,West,89616.0,60.15,Moreno Valley,Other City,33.719281,-116.218805
+Menifee,CA,West,103680.0,17.91,Moreno Valley,Other City,33.686443,-117.177044
+Champaign,IL,Midwest,88628.0,81.4,Peoria,Other City,40.116484,-88.243093
+Buena Park,CA,West,83542.0,5.26,Anaheim,Other City,33.870413,-117.996217
+Johns Creek,GA,South,82230.0,21.76,Atlanta,Other City,34.018156,-84.190196
+Westland,MI,Midwest,84806.0,17.8,Ann Arbor,Other City,42.323806,-83.400532
+Bloomington,IN,Midwest,79006.0,46.11,Indianapolis,Other City,39.16704,-86.534288
+Warwick,RI,Northeast,82783.0,42.72,Worcester,Other City,41.699272,-71.458611
+Hemet,CA,West,89651.0,20.01,Moreno Valley,Other City,33.74752,-116.971968
+Longview,TX,South,82176.0,57.84,Shreveport,Other City,32.500703,-94.74049
+Lakewood,CA,West,81499.0,11.38,Garden Grove,Other City,33.850346,-118.117191
+Merced,CA,West,87686.0,35.09,Modesto,Other City,37.164154,-120.76786
+Chino,CA,West,91008.0,4.11,Ontario,Other City,34.013356,-117.690075
+Redwood City,CA,West,83077.0,22.39,San Francisco,Other City,37.486324,-122.232523
+Edinburg,TX,South,100964.0,49.65,Brownsville,Other City,26.301398,-98.16245
+Lake Forest,CA,West,85583.0,8.51,Irvine,Other City,33.646926,-117.685921
+Napa,CA,West,79233.0,45.27,Sacramento,Other City,38.489868,-122.321841
+Fayetteville,AR,South,95022.0,210.73,Kansas City,Large Metro (>500k),36.062584,-94.157433
+Bloomington,IL,Midwest,78788.0,34.61,Peoria,Other City,40.479783,-88.993915
+Avondale,AZ,West,89214.0,15.95,Phoenix,Other City,33.435598,-112.349602
+Tustin,CA,West,79514.0,2.39,Santa Ana,Other City,33.745851,-117.826166
+Mountain View,CA,West,82132.0,32.36,San Francisco,Other City,37.389389,-122.08321
+Medford,OR,West,85539.0,119.62,Eugene,Other City,42.326418,-122.87186
+Bellflower,CA,West,78352.0,12.07,Anaheim,Other City,33.88257,-118.116768
+Baldwin Park,CA,West,71692.0,16.37,Los Angeles,Other City,34.085474,-117.961176
+Chino Hills,CA,West,78223.0,7.93,Ontario,Other City,33.99268,-117.760056
+Upland,CA,West,78847.0,2.36,Ontario,Other City,34.09751,-117.648388
+Mount Pleasant,SC,South,90945.0,133.05,Augusta,Other City,32.794065,-79.862585
+Auburn,WA,West,85623.0,10.75,Tacoma,Other City,47.307537,-122.230181
+San Ramon,CA,West,86119.0,0.0,San Francisco,Major Metro (>2M),37.764802,-121.954439
+Pleasanton,CA,West,78691.0,30.83,San Francisco,Other City,37.662431,-121.874679
+Bolingbrook,IL,Midwest,73755.0,13.5,Aurora,Other City,41.70033,-88.071771
+Gastonia,NC,South,80615.0,19.42,Charlotte,Other City,35.262265,-81.183819
+Folsom,CA,West,81077.0,18.46,Sacramento,Other City,38.677959,-121.176058
+Rochester Hills,MI,Midwest,76041.0,23.19,Detroit,Large Metro (>500k),42.658366,-83.149932
+Goodyear,AZ,West,97542.0,18.03,Phoenix,Other City,33.467228,-112.385349
+Union City,CA,West,69502.0,25.36,San Francisco,Other City,37.587258,-122.021574
+Perris,CA,West,78881.0,11.07,Moreno Valley,Other City,33.781873,-117.229848
+Manteca,CA,West,83897.0,11.79,Stockton,Other City,37.798618,-121.211715
+Lynwood,CA,West,66346.0,9.09,Los Angeles,Other City,33.924831,-118.202415
+Pawtucket,RI,Northeast,75176.0,34.18,Worcester,Other City,41.878953,-71.38212
+Apple Valley,CA,West,75603.0,31.57,Fontana,Other City,34.500831,-117.185876
+Layton,UT,West,81726.0,22.12,Salt Lake City,Other City,41.075105,-111.974193
+Turlock,CA,West,72504.0,12.93,Modesto,Other City,37.494657,-120.846594
+Temple,TX,South,83473.0,62.02,Austin,Other City,31.098375,-97.342956
+Missouri City,TX,South,74517.0,14.05,Houston,Other City,29.618567,-95.537722
+Redlands,CA,West,73234.0,8.21,Moreno Valley,Other City,34.055033,-117.182744
+Lauderhill,FL,South,73987.0,9.74,Hollywood,Other City,26.140363,-80.213381
+Milpitas,CA,West,79092.0,37.02,San Francisco,Other City,37.433227,-121.898925
+Jacksonville,NC,South,71908.0,84.79,Fayetteville,Other City,34.750996,-77.430983
+Flagstaff,AZ,West,76177.0,118.53,Scottsdale,Other City,35.198752,-111.651822
+Flower Mound,TX,South,76630.0,16.81,Irving,Other City,33.028385,-97.08672
+Weston,FL,South,68029.0,9.26,Pembroke Pines,Other City,26.100339,-80.399513
+Rancho Cordova,CA,West,79128.0,10.39,Sacramento,Large Metro (>500k),38.589072,-121.302728
+Redondo Beach,CA,West,70620.0,16.73,Los Angeles,Other City,33.839829,-118.384594
+St. Charles,MO,Midwest,70687.0,0.0,St. Louis,Major Metro (>2M),38.787779,-90.674737
+Eau Claire,WI,Midwest,69098.0,78.75,Saint Paul,Other City,44.811349,-91.498494
+North Richland Hills,TX,South,70114.0,9.78,Arlington,Other City,32.834295,-97.228903
+Bismarck,ND,Midwest,73694.0,299.8,Sioux Falls,Other City,46.808327,-100.783739
+Yorba Linda,CA,West,68035.0,6.32,Anaheim,Other City,33.89011,-117.824971
+Kenner,LA,South,65785.0,10.64,New Orleans,Other City,29.994226,-90.241781
+Walnut Creek,CA,West,69809.0,21.43,San Francisco,Other City,37.902073,-122.06187
+Frederick,MD,South,78390.0,40.48,Washington,Other City,39.415779,-77.412756
+Pittsburg,CA,West,76419.0,0.0,Pittsburgh,Major Metro (>2M),38.018175,-121.890123
+Davis,CA,West,67203.0,13.5,Sacramento,Other City,38.543553,-121.739005
+South San Francisco,CA,West,65596.0,0.0,San Francisco,Major Metro (>2M),37.65354,-122.416866
+Camarillo,CA,West,70622.0,46.95,Los Angeles,Large Metro (>500k),34.217637,-119.038354
+North Little Rock,AR,South,64454.0,289.69,St. Louis,Large Metro (>500k),34.769536,-92.267094
+Harlingen,TX,South,71497.0,23.42,Brownsville,Other City,26.190754,-97.69606
+Yuba City,CA,West,69535.0,39.11,Sacramento,Other City,39.140448,-121.616911
+San Clemente,CA,West,64232.0,0.0,San Francisco,Major Metro (>2M),33.427028,-117.612418
+Laguna Niguel,CA,West,64259.0,13.11,Irvine,Other City,33.522526,-117.707553
+Delray Beach,FL,South,66646.0,31.36,Hollywood,Other City,26.461462,-80.07282
+Pico Rivera,CA,West,61561.0,9.69,Los Angeles,Other City,33.983069,-118.096735
+Montebello,CA,West,62056.0,7.96,Los Angeles,Other City,34.01594,-118.111975
+Lodi,CA,West,66509.0,12.21,Stockton,Other City,38.134281,-121.273602
+New Braunfels,TX,South,92993.0,0.0,New York,Major Metro (>2M),29.702827,-98.125735
+Tamarac,FL,South,71578.0,14.71,Pembroke Pines,Other City,26.212861,-80.249771
+Madera,CA,West,66784.0,29.92,Fresno,Other City,37.171626,-119.773799
+Cheyenne,WY,West,64795.0,97.07,Denver,Other City,41.139981,-104.820246
+Haverhill,MA,Northeast,67273.0,28.84,Boston,Other City,42.777783,-71.076772
+Utica,NY,Northeast,64728.0,120.2,Rochester,Other City,43.100903,-75.232664
+La Habra,CA,West,62904.0,6.79,Anaheim,Other City,33.931607,-117.945487
+Encinitas,CA,West,61942.0,12.07,Oceanside,Other City,33.036987,-117.291982
+Greenville,SC,South,70838.0,91.91,Charlotte,Other City,34.851354,-82.398488
+Cedar Park,TX,South,76344.0,18.25,Austin,Other City,30.521712,-97.827833
+Tulare,CA,West,69261.0,61.27,Bakersfield,Other City,36.251647,-118.852583
+Monterey Park,CA,West,60386.0,6.53,Los Angeles,Other City,34.051522,-118.129807
+Mansfield,TX,South,73680.0,12.03,Arlington,Other City,32.563487,-97.142031
+Bristol,CT,Northeast,61052.0,71.27,Yonkers,Other City,41.673521,-72.946486
+Wellington,FL,South,61373.0,43.2,Port St. Lucie,Other City,26.654955,-80.237528
+Cupertino,CA,West,59763.0,37.73,San Francisco,Other City,37.322893,-122.03229
+Gardena,CA,West,60377.0,12.11,Los Angeles,Other City,33.88156,-118.293588
+National City,CA,West,56345.0,2.76,Chula Vista,Other City,32.678109,-117.099197
+Grand Junction,CO,West,65918.0,196.81,Denver,Large Metro (>500k),39.067257,-108.56448
+Rocklin,CA,West,71676.0,20.09,Sacramento,Other City,38.790734,-121.235783
+Chapel Hill,NC,South,58919.0,10.43,Durham,Other City,35.913154,-79.05578
+Broomfield,CO,West,73946.0,14.26,Denver,Other City,39.940399,-105.05208
+Petaluma,CA,West,59682.0,33.72,San Francisco,Other City,38.232583,-122.636465
+North Port,FL,South,76975.0,37.57,Cape Coral,Other City,27.044224,-82.235925
+Lakewood,WA,West,63142.0,6.6,Tacoma,Other City,47.171765,-122.518458
+Huntington Park,CA,West,54547.0,5.05,Los Angeles,Large Metro (>500k),33.980573,-118.225207
+La Mesa,CA,West,60888.0,8.8,San Diego,Other City,32.767829,-117.023084
+Orland Park,IL,Midwest,58345.0,20.63,Chicago,Other City,41.630663,-87.853629
+Lakeville,MN,Midwest,70696.0,22.28,Saint Paul,Other City,44.650051,-93.243279
+Jupiter,FL,South,60926.0,28.44,Port St. Lucie,Other City,26.934225,-80.094209
+Rowlett,TX,South,63291.0,4.41,Garland,Other City,32.902902,-96.56388
+Arcadia,CA,West,56181.0,12.33,Glendale,Other City,34.136207,-118.04015
+Redmond,WA,West,73728.0,10.66,Seattle,Other City,47.669414,-122.123877
+Lake Elsinore,CA,West,69993.0,19.73,Moreno Valley,Other City,33.668077,-117.327262
+Ocala,FL,South,63504.0,64.23,Orlando,Other City,29.187199,-82.140092
+Tinley Park,IL,Midwest,55571.0,22.5,Chicago,Other City,41.573367,-87.784494
+Port Orange,FL,South,62849.0,47.41,Orlando,Large Metro (>500k),29.138687,-80.996829
+Medford,MA,Northeast,61748.0,4.7,Boston,Other City,42.41843,-71.106164
+Coconut Creek,FL,South,57574.0,16.66,Hollywood,Other City,26.251748,-80.178935
+Bowie,MD,South,57922.0,15.5,Washington,Other City,39.00806,-76.77979
+Midwest City,OK,South,58124.0,6.87,Oklahoma City,Other City,35.44951,-97.396703
+Fountain Valley,CA,West,56754.0,3.66,Huntington Beach,Other City,33.703815,-117.962735
+Buckeye,AZ,West,95042.0,29.95,Phoenix,Other City,33.37032,-112.583776
+Woodland,CA,West,61227.0,16.51,Sacramento,Other City,38.678611,-121.773329
+Diamond Bar,CA,West,54534.0,9.45,Ontario,Other City,34.028623,-117.810337
+Santee,CA,West,59497.0,13.79,San Diego,Other City,32.838383,-116.973917
+Sanford,FL,South,61272.0,20.0,Orlando,Other City,28.811735,-81.268022
+Kettering,OH,Midwest,57707.0,44.43,Cincinnati,Other City,39.689504,-84.168827
+New Brunswick,NJ,Northeast,55718.0,0.0,New York,Major Metro (>2M),40.495137,-74.443925
+Decatur,AL,South,57525.0,24.22,Huntsville,Other City,34.60602,-86.983817
+Margate,FL,South,58396.0,16.45,Hollywood,Other City,26.244526,-80.206436
+Weymouth Town,MA,Northeast,57300.0,11.34,Boston,Other City,42.221955,-70.939127
+Hempstead,NY,Northeast,58557.0,20.5,New York,Other City,40.673681,-73.619074
+Eastvale,CA,West,69594.0,6.85,Corona,Other City,33.974707,-117.566541
+Porterville,CA,West,62491.0,47.7,Bakersfield,Other City,36.06523,-119.016768
+West Haven,CT,Northeast,55336.0,54.92,Yonkers,Other City,41.270653,-72.947047
+Brentwood,CA,West,64443.0,22.2,Stockton,Other City,37.931777,-121.696026
+Paramount,CA,West,53255.0,11.36,Los Angeles,Other City,33.898917,-118.171005
+Georgetown,TX,South,71788.0,25.77,Austin,Other City,30.637015,-97.677563
+St. Peters,MO,Midwest,57692.0,0.0,St. Louis,Major Metro (>2M),38.791612,-90.595847
+Hanford,CA,West,57920.0,29.34,Fresno,Other City,36.327796,-119.646157
+Normal,IL,Midwest,52920.0,34.25,Peoria,Other City,40.509296,-88.984394
+Rosemead,CA,West,51043.0,9.98,Los Angeles,Other City,34.080863,-118.073219
+Lehi,UT,West,77110.0,25.81,Salt Lake City,Other City,40.388111,-111.848602
+Pocatello,ID,West,56582.0,147.87,Salt Lake City,Other City,42.862029,-112.450627
+Highland,CA,West,56789.0,12.02,Moreno Valley,Other City,34.11213,-117.180797
+Novato,CA,West,53055.0,24.25,San Francisco,Other City,38.106198,-122.568119
+San Marcos,TX,South,67143.0,0.0,San Francisco,Major Metro (>2M),29.882644,-97.940583
+Revere,MA,Northeast,60577.0,4.11,Boston,Other City,42.40843,-71.011995
+Pflugerville,TX,South,64528.0,13.95,Austin,Other City,30.43937,-97.620004
+Bellevue,NE,Midwest,63336.0,8.55,Omaha,Other City,41.136512,-95.89374
+Smyrna,GA,South,55863.0,11.81,Atlanta,Other City,33.883887,-84.514745
+Sarasota,FL,South,55508.0,30.43,St. Petersburg,Other City,27.336581,-82.530855
+Blue Springs,MO,Midwest,58720.0,16.92,Kansas City,Other City,39.017316,-94.282265
+Colton,CA,West,53959.0,7.07,Fontana,Other City,34.073902,-117.313655
+Euless,TX,South,60360.0,7.15,Arlington,Other City,32.837073,-97.081954
+Castle Rock,CO,West,74065.0,26.27,Denver,Other City,39.372255,-104.858682
+Cathedral City,CA,West,51964.0,45.41,Moreno Valley,Other City,33.781003,-116.464076
+Pensacola,FL,South,54059.0,52.57,Mobile,Other City,30.421309,-87.216915
+Yucaipa,CA,West,54428.0,12.42,Moreno Valley,Other City,34.033625,-117.043087
+Watsonville,CA,West,52457.0,65.34,Modesto,Other City,36.909277,-121.752907
+Richland,WA,West,60867.0,129.27,Spokane,Other City,46.28043,-119.275205
+Delano,CA,West,50498.0,30.15,Bakersfield,Other City,35.768842,-119.247053
+Placentia,CA,West,51797.0,3.86,Anaheim,Other City,33.871481,-117.861734
+West New York,NJ,Northeast,52438.0,0.0,New York,Major Metro (>2M),40.785612,-74.009313
+Dublin,CA,West,71068.0,26.96,San Francisco,Other City,37.702152,-121.935792
+Peabody,MA,Northeast,54204.0,13.36,Boston,Other City,42.527873,-70.928661
+Perth Amboy,NJ,Northeast,55226.0,16.22,Newark,Other City,40.513322,-74.272424
+Bradenton,FL,South,55795.0,18.93,St. Petersburg,Other City,27.498928,-82.574819
+Gilroy,CA,West,58696.0,53.63,Modesto,Other City,37.006508,-121.563172
+DeSoto,TX,South,55882.0,13.35,Dallas,Other City,32.589783,-96.857018
+Harrisonburg,VA,South,51784.0,100.22,Richmond,Other City,38.449331,-78.868883
+Minnetonka,MN,Midwest,53529.0,10.09,Minneapolis,Other City,44.940509,-93.463894
+Elkhart,IN,Midwest,53785.0,51.95,Fort Wayne,Other City,41.60128,-85.85906
+Glendora,CA,West,52095.0,13.28,Ontario,Other City,34.136119,-117.865339
+Southaven,MS,South,54908.0,11.47,Memphis,Other City,34.987382,-90.003486
+Joplin,MO,Midwest,51848.0,67.95,Springfield,Other City,37.084184,-94.513339
+Palm Beach Gardens,FL,South,59088.0,33.79,Port St. Lucie,Other City,26.823395,-80.138655
+Brookhaven,GA,South,56848.0,8.03,Atlanta,Other City,33.858437,-84.340203
+Plainfield,NJ,Northeast,54358.0,15.36,Newark,Other City,40.620141,-74.422242
+Palm Desert,CA,West,51290.0,50.9,Moreno Valley,Other City,33.728818,-116.382571
+Huntersville,NC,South,61202.0,12.67,Charlotte,Other City,35.410828,-80.84293
+Tigard,OR,West,55161.0,7.39,Portland,Other City,45.430747,-122.771933
+Kentwood,MI,Midwest,54042.0,6.59,Grand Rapids,Other City,42.869473,-85.644749
+Doral,FL,South,74891.0,5.48,Hialeah,Other City,25.819542,-80.35533
+Apple Valley,MN,Midwest,55594.0,16.55,Saint Paul,Other City,44.731909,-93.21772
+Grapevine,TX,South,50763.0,11.19,Irving,Other City,32.933738,-97.078875
+Aliso Viejo,CA,West,51896.0,9.46,Irvine,Other City,33.576138,-117.725812
+Sammamish,WA,West,66586.0,13.57,Seattle,Other City,47.601755,-122.041684
+Casa Grande,AZ,West,55186.0,29.99,Chandler,Other City,32.877283,-111.753682
+Pinellas Park,FL,South,53352.0,6.32,St. Petersburg,Other City,27.842803,-82.699544
+West Sacramento,CA,West,54163.0,0.0,Sacramento,Major Metro (>2M),38.580461,-121.530234
+Burien,WA,West,51505.0,9.45,Seattle,Other City,47.469918,-122.348527
+Commerce City,CO,West,63050.0,5.64,Denver,Other City,39.80832,-104.933868
+Cerritos,CA,West,49016.0,8.26,Anaheim,Other City,33.864429,-118.053932
+Downers Grove,IL,Midwest,49996.0,16.17,Aurora,Other City,41.793682,-88.010228
+Coral Gables,FL,South,49696.0,4.6,Miami,Other City,25.73311,-80.258511
+Wilson,NC,South,47767.0,40.82,Raleigh,Other City,35.705911,-77.917571
+Poway,CA,West,48737.0,18.52,San Diego,Other City,32.962823,-117.035864
+Edina,MN,Midwest,53037.0,7.38,Minneapolis,Other City,44.889703,-93.350122
+Rancho Santa Margarita,CA,West,47702.0,26.82,Riverside,Large Metro (>500k),33.640884,-117.602934
+La Mirada,CA,West,47644.0,7.33,Anaheim,Other City,33.906097,-118.010709
+Cypress,CA,West,49955.0,6.64,Garden Grove,Other City,33.824824,-118.039937
+Galveston,TX,South,53265.0,34.29,Houston,Other City,29.387225,-94.992736
+Murray,UT,West,50041.0,6.49,Salt Lake City,Other City,40.666784,-111.888417
+Parker,CO,West,58733.0,19.52,Denver,Other City,39.518451,-104.761264
+Bedford,TX,South,49455.0,7.74,Arlington,Other City,32.844017,-97.143067
+East Lansing,MI,Midwest,45403.0,48.55,Ann Arbor,Other City,42.732031,-84.472168
+Methuen,MA,Northeast,52812.0,26.15,Boston,Other City,42.726202,-71.190892
+Covina,CA,West,50717.0,13.77,Ontario,Other City,34.087793,-117.889116
+Olympia,WA,West,55151.0,25.64,Tacoma,Other City,47.045102,-122.895008
+Euclid,OH,Midwest,49279.0,10.84,Cleveland,Other City,41.593105,-81.526787
+Salina,KS,Midwest,46734.0,80.99,Wichita,Other City,38.84028,-97.611424
+Azusa,CA,West,49704.0,15.39,Ontario,Other City,34.133875,-117.905605
+Chesterfield,MO,Midwest,49645.0,20.06,St. Louis,Other City,38.658176,-90.568062
+Leesburg,VA,South,48465.0,31.82,Washington,Other City,39.115451,-77.564561
+Dunwoody,GA,South,51458.0,13.95,Atlanta,Other City,33.946379,-84.334269
+Roseville,MI,Midwest,47476.0,12.73,Detroit,Other City,42.497258,-82.937141
+Bonita Springs,FL,South,53945.0,18.65,Cape Coral,Other City,26.339806,-81.778697
+Portage,MI,Midwest,48936.0,52.81,Grand Rapids,Other City,42.201154,-85.580002
+St. Louis Park,MN,Midwest,49500.0,0.0,St. Louis,Major Metro (>2M),44.947573,-93.356902
+Collierville,TN,South,51170.0,23.01,Memphis,Other City,35.042036,-89.664527
+Middletown,CT,Northeast,48152.0,65.19,Worcester,Other City,41.562318,-72.650906
+East Providence,RI,Northeast,47012.0,37.63,Worcester,Other City,41.819408,-71.376257
+Wauwatosa,WI,Midwest,47919.0,5.19,Milwaukee,Other City,43.049412,-88.007927
+Mentor,OH,Midwest,47302.0,21.69,Cleveland,Other City,41.666478,-81.339977
+Ceres,CA,West,49183.0,3.73,Modesto,Other City,37.594932,-120.95771
+Cedar Hill,TX,South,48733.0,11.1,Grand Prairie,Other City,32.588807,-96.955367
+San Luis Obispo,CA,West,47529.0,0.0,San Francisco,Major Metro (>2M),35.354021,-120.375716
+Palm Springs,CA,West,44935.0,40.45,Moreno Valley,Other City,33.824627,-116.540303
+Texas City,TX,South,53084.0,37.03,Houston,Other City,29.396013,-94.917548
+Summerville,SC,South,50839.0,110.74,Augusta,Other City,33.01867,-80.17627
+Twin Falls,ID,West,52315.0,114.13,Boise,Other City,42.555854,-114.470068
+Jeffersonville,IN,Midwest,49771.0,2.04,Louisville,Other City,38.277023,-85.73716
+San Jacinto,CA,West,54077.0,0.0,San Francisco,Major Metro (>2M),33.783966,-116.958909
+Altoona,PA,Northeast,43821.0,84.43,Pittsburgh,Other City,40.519359,-78.39683
+Columbus,IN,Midwest,50896.0,0.0,Columbus,Major Metro (>2M),39.20144,-85.92138
+Apopka,FL,South,55056.0,12.3,Orlando,Other City,28.673281,-81.511647
+Elmhurst,IL,Midwest,45648.0,16.08,Chicago,Other City,41.899474,-87.940342
+Maricopa,AZ,West,59605.0,25.08,Phoenix,Other City,33.34883,-112.49123
+Glenview,IL,Midwest,47896.0,16.22,Chicago,Other City,42.070066,-87.811404
+Cleveland Heights,OH,Midwest,45002.0,0.0,Cleveland,Major Metro (>2M),41.520052,-81.556235
+Draper,UT,West,50635.0,16.35,Salt Lake City,Other City,40.524778,-111.862799
+Lincoln,CA,West,50131.0,23.99,Sacramento,Large Metro (>500k),38.891574,-121.29318
+Lacey,WA,West,56263.0,23.18,Tacoma,Other City,47.026388,-122.807226
+Strongsville,OH,Midwest,46165.0,14.7,Cleveland,Other City,41.314473,-81.83511
+Barnstable Town,MA,Northeast,48922.0,61.83,Boston,Other City,41.66379,-70.303016
+Wylie,TX,South,57063.0,9.15,Garland,Other City,33.015156,-96.538804
+Sayreville,NJ,Northeast,45136.0,21.26,Newark,Other City,40.463536,-74.36185
+Charlottesville,VA,South,46289.0,0.0,Charlotte,Major Metro (>2M),38.029306,-78.476678
+Littleton,CO,West,45531.0,8.8,Denver,Other City,39.613321,-105.016649
+Titusville,FL,South,48595.0,35.1,Orlando,Other City,28.612624,-80.807954
+Newark,CA,West,47470.0,26.8,San Francisco,Large Metro (>500k),37.529659,-122.04024
+Pittsfield,MA,Northeast,43730.0,75.42,Worcester,Other City,42.448478,-73.254107
+Lombard,IL,Midwest,44055.0,17.75,Aurora,Other City,41.886469,-88.020154
+Attleboro,MA,Northeast,46384.0,30.89,Boston,Other City,41.94397,-71.28043
+DeKalb,IL,Midwest,40697.0,24.96,Aurora,Other City,41.890345,-88.771395
+Blacksburg,VA,South,45147.0,78.47,Winston-Salem,Other City,37.229657,-80.413677
+Dublin,OH,Midwest,48893.0,101.47,Cincinnati,Other City,40.099601,-83.113556
+Haltom City,TX,South,45771.0,10.36,Arlington,Other City,32.799574,-97.269182
+Lompoc,CA,West,44086.0,79.24,Oxnard,Other City,34.63915,-120.457901
+El Centro,CA,West,44184.0,93.2,San Diego,Large Metro (>500k),32.792,-115.563051
+Danville,CA,West,43449.0,23.14,San Francisco,Other City,37.822589,-122.000825
+Jefferson City,MO,Midwest,42644.0,106.85,St. Louis,Other City,38.577359,-92.172427
+Cutler Bay,FL,South,44738.0,15.56,Miami,Other City,25.5783,-80.3377
+Oakland Park,FL,South,44056.0,11.14,Hollywood,Other City,26.172307,-80.131989
+North Miami Beach,FL,South,43269.0,0.0,Miami,Major Metro (>2M),25.933149,-80.162546
+Freeport,NY,Northeast,44210.0,22.51,New York,Other City,40.657607,-73.583583
+Moline,IL,Midwest,20937.0,73.97,Peoria,Other City,41.505834,-90.513664
+Coachella,CA,West,42279.0,63.26,Moreno Valley,Other City,33.679496,-116.17628
+Fort Pierce,FL,South,47153.0,98.98,Orlando,Large Metro (>500k),27.446706,-80.325606
+Smyrna,TN,South,53760.0,11.91,Murfreesboro,Other City,35.98246,-86.519949
+Bountiful,UT,West,45353.0,8.9,Salt Lake City,Other City,40.889461,-111.880482
+Fond du Lac,WI,Midwest,44527.0,56.39,Milwaukee,Other City,43.753341,-88.44938
+Everett,MA,Northeast,48685.0,3.36,Boston,Other City,42.40859,-71.0542
+Keller,TX,South,45320.0,15.07,Arlington,Other City,32.929966,-97.227125
+Belleville,IL,Midwest,42155.0,14.04,St. Louis,Other City,38.513581,-89.984163
+Cleveland,TN,South,47725.0,0.0,Cleveland,Major Metro (>2M),35.159518,-84.876611
+North Lauderdale,FL,South,44635.0,14.96,Hollywood,Other City,26.217305,-80.225881
+Fairfield,OH,Midwest,44602.0,107.06,Akron,Other City,39.788611,-82.641888
+Salem,MA,Northeast,44541.0,13.78,Boston,Large Metro (>500k),42.519529,-70.896723
+Rancho Palos Verdes,CA,West,41805.0,22.18,Los Angeles,Large Metro (>500k),33.748331,-118.370768
+San Bruno,CA,West,43218.0,0.0,San Francisco,Major Metro (>2M),37.624854,-122.414599
+Apex,NC,South,65541.0,12.37,Raleigh,Other City,35.732535,-78.850552
+Midland,MI,Midwest,42404.0,84.62,Grand Rapids,Other City,43.615583,-84.247212
+Altamonte Springs,FL,South,45772.0,8.53,Orlando,Other City,28.661915,-81.38859
+Hutchinson,KS,Midwest,39995.0,41.7,Wichita,Other City,38.060844,-97.929774
+Buffalo Grove,IL,Midwest,42934.0,25.51,Chicago,Large Metro (>500k),42.154421,-87.958962
+Urbandale,IA,Midwest,45591.0,6.93,Des Moines,Other City,41.627451,-93.738024
+State College,PA,Northeast,40902.0,114.84,Pittsburgh,Other City,40.79445,-77.861639
+Urbana,IL,Midwest,38741.0,83.21,Peoria,Other City,40.111717,-88.207301
+Plainfield,IL,Midwest,44941.0,12.05,Aurora,Other City,41.608671,-88.205434
+Manassas,VA,South,42620.0,25.99,Washington,Other City,38.750949,-77.475267
+Bartlett,IL,Midwest,40829.0,17.35,Aurora,Other City,41.990848,-88.185003
+Kearny,NJ,Northeast,41157.0,2.67,Newark,Other City,40.768434,-74.145421
+Oro Valley,AZ,West,47053.0,12.28,Tucson,Other City,32.400053,-110.955317
+Findlay,OH,Midwest,40408.0,42.6,Toledo,Other City,41.041387,-83.650398
+Rohnert Park,CA,West,44461.0,41.87,San Francisco,Other City,38.339637,-122.701098
+Westfield,MA,Northeast,40794.0,49.57,Worcester,Other City,42.120541,-72.748916
+Linden,NJ,Northeast,43478.0,8.71,Newark,Other City,40.622048,-74.24459
+Wilkes,PA,Northeast,,96.07,Newark,Other City,41.246482,-75.881732
+Woonsocket,RI,Northeast,43029.0,23.23,Worcester,Other City,42.002876,-71.514784
+Leominster,MA,Northeast,43620.0,18.35,Worcester,Other City,42.526744,-71.761489
+Shelton,CT,Northeast,41206.0,49.74,Yonkers,Other City,41.316486,-73.093164
+Brea,CA,West,47099.0,5.73,Anaheim,Other City,33.917044,-117.888855
+Rockwall,TX,South,47859.0,13.57,Garland,Other City,32.892346,-96.406699
+Riverton,UT,West,44864.0,16.95,Salt Lake City,Other City,40.517976,-111.93937
+St. Cloud,FL,South,59851.0,0.0,St. Louis,Major Metro (>2M),28.249853,-81.283904
+Quincy,IL,Midwest,39441.0,109.47,Peoria,Other City,39.935602,-91.409873
+Morgan Hill,CA,West,45291.0,50.4,Modesto,Other City,37.130408,-121.654497
+Edmonds,WA,West,42705.0,14.28,Seattle,Other City,47.810574,-122.377495
+Burleson,TX,South,48970.0,67.72,Austin,Other City,30.476488,-96.635349
+Beverly,MA,Northeast,42414.0,15.98,Boston,Other City,42.548974,-70.878188
+Mankato,MN,Midwest,44444.0,66.85,Minneapolis,Other City,44.165853,-94.002801
+Hagerstown,MD,South,43374.0,62.57,Washington,Other City,39.643045,-77.719108
+Campbell,CA,West,43464.0,42.56,San Francisco,Other City,37.287063,-121.944881
+Beaumont,CA,West,53544.0,14.58,Moreno Valley,Other City,33.929992,-116.976309
+La Puente,CA,West,37835.0,13.38,Anaheim,Other City,34.028062,-117.953097
+Crystal Lake,IL,Midwest,40463.0,33.17,Aurora,Other City,42.241134,-88.316197
+Fitchburg,MA,Northeast,41621.0,22.18,Worcester,Other City,42.583898,-71.803827
+Carol Stream,IL,Midwest,39656.0,14.19,Aurora,Other City,41.912529,-88.134793
+Hickory,NC,South,43352.0,44.91,Charlotte,Other City,35.733331,-81.344291
+Streamwood,IL,Midwest,39556.0,19.69,Aurora,Other City,42.025583,-88.178409
+Norwich,CT,Northeast,40054.0,52.87,Worcester,Other City,41.524354,-72.075901
+Coppell,TX,South,42513.0,10.48,Irving,Other City,32.95526,-97.01557
+San Gabriel,CA,West,39211.0,0.0,San Francisco,Major Metro (>2M),34.0991,-118.108555
+Florence,AL,South,40781.0,62.25,Huntsville,Other City,34.79981,-87.677251
+Peachtree Corners,GA,South,42147.0,17.99,Atlanta,Other City,33.970101,-84.221587
+Brentwood,TN,South,44830.0,8.97,Nashville,Other City,36.032569,-86.782523
+Bozeman,MT,West,53500.0,291.41,Boise,Other City,45.679429,-111.044047
+New Berlin,WI,Midwest,40387.0,0.0,New York,Major Metro (>2M),42.976218,-88.108497
+Goose Creek,SC,South,45858.0,118.84,Augusta,Other City,32.996104,-80.038729
+Huntsville,TX,South,46202.0,67.22,Houston,Large Metro (>500k),30.723526,-95.550777
+Prescott Valley,AZ,West,47015.0,79.4,Scottsdale,Other City,34.595078,-112.333863
+Maplewood,MN,Midwest,41405.0,4.35,Saint Paul,Other City,45.008222,-93.045699
+Romeoville,IL,Midwest,40132.0,14.25,Aurora,Other City,41.647531,-88.089506
+Duncanville,TX,South,40288.0,8.32,Grand Prairie,Other City,32.6518,-96.908337
+The Colony,TX,South,44323.0,11.88,Plano,Other City,33.089009,-96.886392
+Culver City,CA,West,40357.0,9.02,Los Angeles,Other City,34.021122,-118.396466
+Marlborough,MA,Northeast,41391.0,14.06,Worcester,Other City,42.346859,-71.552519
+Hilton Head Island,SC,South,37708.0,116.35,Augusta,Other City,32.161849,-80.751262
+Moorhead,MN,Midwest,44443.0,213.1,Minneapolis,Other City,46.873908,-96.753867
+Calexico,CA,West,38599.0,92.8,Chula Vista,Other City,32.671315,-115.492711
+Bullhead City,AZ,West,41593.0,66.03,Henderson,Other City,35.145,-114.56278
+La Quinta,CA,West,37933.0,56.75,Moreno Valley,Other City,33.677474,-116.295879
+Lancaster,OH,Midwest,40616.0,27.26,Columbus,Large Metro (>500k),39.713675,-82.599329
+Wausau,WI,Midwest,39906.0,130.75,Madison,Other City,44.959786,-89.627279
+Sherman,TX,South,44052.0,70.61,Amarillo,Other City,36.245229,-101.885869
+Ocoee,FL,South,47290.0,10.26,Orlando,Other City,28.569447,-81.544194
+Shakopee,MN,Midwest,44135.0,17.87,Minneapolis,Other City,44.798019,-93.526899
+Woburn,MA,Northeast,40992.0,9.51,Boston,Other City,42.479262,-71.152277
+Bremerton,WA,West,43983.0,13.96,Seattle,Other City,47.565366,-122.624684
+Rock Island,IL,Midwest,37264.0,72.95,Peoria,Other City,41.441179,-90.576614
+Muskogee,OK,South,36933.0,47.73,Tulsa,Other City,35.66302,-95.392771
+Cape Girardeau,MO,Midwest,39795.0,98.5,St. Louis,Large Metro (>500k),37.304731,-89.517642
+Greenacres,FL,South,43651.0,42.19,Hollywood,Other City,26.623679,-80.125321
+Ormond Beach,FL,South,43127.0,55.06,Orlando,Other City,29.285413,-81.055792
+Hallandale Beach,FL,South,41102.0,2.07,Hollywood,Other City,25.981202,-80.148379
+Stanton,CA,West,38271.0,3.37,Garden Grove,Other City,33.794103,-117.995104
+Puyallup,WA,West,42610.0,8.56,Tacoma,Other City,47.184901,-122.29214
+Pacifica,CA,West,38048.0,12.96,San Francisco,Other City,37.598037,-122.499523
+Hanover Park,IL,Midwest,37222.0,18.8,Aurora,Other City,41.999472,-88.145073
+Hurst,TX,South,40053.0,7.06,Arlington,Other City,32.823462,-97.170568
+Marana,AZ,West,52542.0,20.83,Tucson,Other City,32.448374,-111.211475
+Carpentersville,IL,Midwest,37834.0,25.09,Aurora,Other City,42.121136,-88.257858
+Oakley,CA,West,43525.0,23.18,Stockton,Other City,37.997422,-121.712454
+Huber Heights,OH,Midwest,43095.0,56.38,Cincinnati,Other City,39.859024,-84.11127
+Lancaster,TX,South,40958.0,12.94,Dallas,Large Metro (>500k),32.59208,-96.756108
+Montclair,CA,West,37842.0,2.44,Ontario,Other City,34.07751,-117.689778
+Wheeling,IL,Midwest,38823.0,23.76,Chicago,Other City,42.138889,-87.931094
+Brookfield,WI,Midwest,41342.0,11.23,Milwaukee,Other City,43.061558,-88.126068
+Park Ridge,IL,Midwest,39368.0,14.23,Chicago,Other City,42.011233,-87.840603
+Roy,UT,West,39064.0,29.23,Salt Lake City,Other City,41.171536,-112.027374
+Winter Garden,FL,South,46518.0,12.7,Orlando,Other City,28.565665,-81.585674
+Chelsea,MA,Northeast,39890.0,2.42,Boston,Other City,42.391224,-71.03693
+Valley Stream,NY,Northeast,40288.0,16.14,New York,Other City,40.663136,-73.705696
+Lake Oswego,OR,West,40457.0,6.54,Portland,Other City,45.420675,-122.670649
+Friendswood,TX,South,40888.0,18.87,Houston,Other City,29.5294,-95.201045
+Westerville,OH,Midwest,38911.0,99.23,Akron,Other City,40.126139,-82.929529
+Northglenn,CO,West,37948.0,11.79,Denver,Other City,39.910086,-104.987552
+Phenix City,AL,South,38413.0,1.03,Columbus,Other City,32.470976,-85.000765
+Grove City,OH,Midwest,41423.0,92.93,Cincinnati,Other City,39.881452,-83.092964
+Texarkana,TX,South,36156.0,66.28,Shreveport,Other City,33.446675,-94.077148
+Addison,IL,Midwest,35685.0,18.88,Chicago,Other City,41.931696,-87.988956
+Lincoln Park,MI,Midwest,39807.0,8.8,Detroit,Large Metro (>500k),42.250594,-83.178536
+Calumet City,IL,Midwest,35708.0,18.81,Chicago,Other City,41.616016,-87.529584
+Aventura,FL,South,39621.0,3.82,Hollywood,Other City,25.956481,-80.139212
+Martinez,CA,West,37093.0,22.7,San Francisco,Other City,38.013893,-122.133867
+Greenfield,WI,Midwest,37521.0,6.65,Milwaukee,Other City,42.95969,-87.98132
+Apache Junction,AZ,West,38855.0,14.49,Gilbert,Other City,33.415048,-111.549577
+Monrovia,CA,West,37656.0,14.54,Glendale,Other City,34.14835,-118.001452
+Weslaco,TX,South,40858.0,35.44,Brownsville,Other City,26.15943,-97.990736
+Keizer,OR,West,39122.0,3.75,Salem,Other City,44.9969,-123.026627
+Spanish Fork,UT,West,42694.0,46.27,Salt Lake City,Other City,40.115013,-111.654777
+Panama City,FL,South,34254.0,84.68,Tallahassee,Other City,30.158652,-85.660294
+Oak Hill,AL,South,19.0,55.22,Montgomery,Other City,31.920983,-87.082763
+Bettles,AK,West,0.0,1694.43,Seattle,Other City,66.9077,-151.534351
+Winkelman,AZ,West,249.0,54.04,Tucson,Other City,32.987566,-110.770938
+Victoria,AR,South,0.0,41.87,Memphis,Other City,35.756743,-90.055924
+Kingstree,SC,South,3202.0,109.89,Fayetteville,Other City,33.667664,-79.830626
